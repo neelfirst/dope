@@ -1,0 +1,1546 @@
+study_id,dataset,analyte,time_h,conc_nmol_per_l,raw_value,raw_unit,mol_weight,sd_raw,n_subjects
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,190.5,556.991011,0.133533582,mg/l,239.741,0.116206437,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,191.0,984.150216,0.235941157,mg/l,239.741,0.11274799,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,192.0,831.55094,0.199356854,mg/l,239.741,0.08300537,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,193.0,502.957467,0.120579526,mg/l,239.741,0.05534049,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,194.0,341.702713,0.08192015,mg/l,239.741,0.0255978666,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,196.0,180.761709,0.0433359928,mg/l,239.741,0.0124557745,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,198.0,126.571291,0.0303443279,mg/l,239.741,0.0103780208,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,200.0,92.588135,0.022197172,mg/l,239.741,0.008300268,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,202.0,73.019526,0.0175057743,mg/l,239.741,NaN,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,214.0,44.67222,0.0107097626,mg/l,239.741,NaN,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,226.0,27.71986,0.006645587,mg/l,239.741,NaN,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Bupropion (n=10),bup,238.0,16.549001,0.003967474,mg/l,239.741,NaN,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,190.5,604.455052,0.154583335,mg/l,255.74,0.142916664,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,191.0,1094.861969,0.28,mg/l,255.74,0.18375,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,192.0,1322.958231,0.338333338,mg/l,255.74,0.179375,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,193.0,1482.625569,0.379166663,mg/l,255.74,0.221666664,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,194.0,1408.494303,0.360208333,mg/l,255.74,0.176458329,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,196.0,1271.636568,0.325208336,mg/l,255.74,0.189583331,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,198.0,1265.934152,0.32375,mg/l,255.74,0.169166669,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,200.0,1180.398061,0.301875,mg/l,255.74,0.179375,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,202.0,1117.671577,0.285833329,mg/l,255.74,0.138541669,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,214.0,958.004184,0.24499999,mg/l,255.74,0.125416666,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,226.0,655.776715,0.167708337,mg/l,255.74,0.0933333337,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,238.0,518.918984,0.132708341,mg/l,255.74,0.08604167,10
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a - Hydroxybupropion (n=10),ohb,262.0,290.822711,0.074375,mg/l,255.74,0.0495833345,10
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,288.0153,1509.734283,364.988831,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,289.0192,1501.380216,362.969177,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,290.0299,1539.454196,372.173828,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,291.1064,1689.882882,408.541016,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,292.0909,1881.95237,454.975159,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,293.0946,2203.531645,532.7192,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,294.0823,2251.404923,544.2929,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,295.048,2316.408212,560.0079,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,296.0493,2290.949036,553.852966,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,298.0163,2164.304818,523.23584,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,299.9656,2084.11313,503.848938,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,301.9744,2074.735788,501.5819,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,303.9615,1918.743321,463.869629,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,307.9854,1611.595941,389.6146,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Threohydrobupropion 300 mg ER (n=30),thb,311.9904,1507.31561,364.4041,ng/ml,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,288.0065,1781.021757,0.430574477,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,288.5234,1795.159189,0.4339923,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,289.0246,2034.155785,0.4917714,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,289.5372,2185.158651,0.5282774,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,290.0581,2226.175308,0.538193464,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,290.5779,2259.861129,0.546337247,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,291.0862,2215.35285,0.535577059,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,291.5937,2165.957006,0.523635268,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,292.1076,2160.545506,0.522327,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,293.0981,2061.778873,0.498449475,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,294.0764,2046.119037,0.4946636,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,294.5666,2045.619887,0.494542927,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,295.0674,2115.984489,0.511554062,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,295.5573,2279.230165,0.551019847,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,296.0313,2334.958243,0.5644925,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,296.5306,2395.548683,0.579140663,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,297.041,2365.701365,0.571924865,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,297.5405,2262.547103,0.5469866,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,298.0221,2203.401763,0.5326878,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,299.014,2114.40951,0.5111733,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,299.9518,1991.256923,0.4814003,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,300.4713,2022.499377,0.488953382,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,300.9482,2097.776279,0.5071521,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,301.4511,2182.802384,0.527707756,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,301.9414,2348.491667,0.5677643,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,302.4529,2325.975128,0.562320769,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,302.9619,2286.353917,0.552742064,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,303.4535,2295.628797,0.554984331,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,303.9859,2248.651745,0.5436273,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,304.9489,2130.361479,0.5150298,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,305.9384,2024.264034,0.48938,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,307.9489,1860.916048,0.449889481,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,309.9637,1726.891052,0.417488,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Threohydrobupropion 100 mg IR (n=30),thb,311.9729,1719.95723,0.4158117,mg/l,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,288.0,2811.449128,719.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,289.01,2877.92289,736.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,290.01,2948.306874,754.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,291.03,3300.226793,844.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,292.02,3667.787597,938.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,292.99,3910.221319,1000.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,293.98,3910.221319,1000.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,294.95,3988.425745,1020.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,295.96,4027.527958,1030.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,297.94,3949.323532,1010.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,299.9,3667.787597,938.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,301.8,3573.942285,914.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,303.9,3409.71299,872.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,307.9,2858.371784,731.0,ng/ml,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Hydroxybupropion 300 mg ER (n=30),ohb,312.0,2838.820677,726.0,ng/ml,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,288.0071,3232.920544,0.8267871,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,288.517,3359.660593,0.8591996,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,289.0082,3833.612262,0.980408,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,289.5192,4015.16595,1.02683854,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,290.0021,4062.788144,1.03901744,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,290.4854,4128.681864,1.0558691,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,291.0174,4084.832252,1.044655,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,291.5235,4022.769219,1.028783,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,292.0316,4058.152811,1.037832,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,292.989,3714.887569,0.950045347,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,293.977,3639.542895,0.9307767,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,294.5087,3583.512399,0.916447461,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,294.968,3722.549073,0.9520047,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,295.4551,3983.335927,1.01869833,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,295.963,4006.53875,1.02463222,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,296.4469,4102.88457,1.0492717,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,296.9288,4095.693048,1.04743254,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,297.46,4015.301126,1.02687311,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,297.9657,3928.876476,1.00477087,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,298.922,3530.797458,0.902966142,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,299.8865,3552.9573,0.9086333,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,300.3684,3545.766012,0.9067942,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,300.8529,3672.563705,0.939221442,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,301.3624,3781.032553,0.966961265,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,301.8466,3895.649249,0.996273339,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,302.3296,3943.272151,1.00845242,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,302.8618,3911.602956,1.00035334,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,303.3688,3892.173051,0.995384336,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,303.9002,3823.961226,0.977939844,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,304.8871,3693.802897,0.944653153,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,305.8994,3563.586455,0.9113516,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,307.9238,3297.063299,0.843190968,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,309.9751,3109.657336,0.795263767,mg/l,255.74,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Hydroxybupropion 100 mg IR (n=30),ohb,311.9801,3147.712521,0.804996,mg/l,255.74,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,288.0148,312.745774,75.60848,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,289.0202,319.56721,77.25761,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,290.0537,329.036239,79.546814,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,291.0667,347.788523,84.08031,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,292.0555,369.858494,89.41588,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,293.057,411.813184,99.55872,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,294.0064,413.339286,99.9276657,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,295.0443,429.768027,103.899429,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,295.9903,425.991533,102.986435,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,298.0077,408.478017,98.75242,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,300.0019,395.93927,95.72109,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,301.9801,399.643381,96.6165848,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,303.968,377.162297,91.1816254,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,308.0166,322.578291,77.98556,ng/ml,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Erythrohydrobupropion 300 mg ER (n=30),ehb,312.0171,316.391314,76.4898148,ng/ml,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,287.9929,361.139202,0.08730793,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,288.5013,373.332313,0.0902557,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,288.9965,406.408046,0.09825199,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,289.5082,423.903755,0.1024817,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,290.0422,435.098996,0.105188228,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,290.5467,441.3267,0.106693819,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,291.0443,436.617823,0.105555415,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,291.5382,426.2749,0.103054941,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,292.0666,428.522057,0.103598207,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,293.0313,412.811087,0.09979997,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,294.0589,413.000616,0.09984579,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,294.5602,414.257143,0.100149564,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,295.0418,425.791079,0.102937974,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,295.5023,445.613951,0.107730292,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,296.004,447.533292,0.108194306,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,296.5054,448.789826,0.108498082,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,297.0305,446.065781,0.107839525,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,297.496,432.412427,0.104538731,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,297.9904,422.732347,0.102198504,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,299.0077,406.682702,0.09831839,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,299.9766,397.599987,0.09612258,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,300.4771,397.530852,0.0961058661,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,300.9574,407.07632,0.09841355,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,301.4617,412.97263,0.0998390242,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,301.9528,439.420087,0.106232882,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,302.4745,431.393445,0.104292385,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,302.9723,427.015971,0.1032341,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,303.4762,432.249428,0.104499325,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,303.9729,426.214893,0.103040434,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,304.9635,409.837481,0.09908108,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,305.9808,393.787812,0.09520096,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,307.9931,368.320398,0.0890440345,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,310.0345,347.157683,0.0839278,mg/l,241.757,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Erythrohydrobupropion 100 mg IR (n=30),ehb,312.0411,354.172247,0.08562362,mg/l,241.757,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,288.0085,111.649497,26.7669621,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,289.0345,107.793202,25.84245,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,290.0628,195.081317,46.76899,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,292.0702,539.436934,129.32515,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,293.0565,654.086518,156.811356,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,294.0565,563.653205,135.130783,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,295.061,488.029081,117.00058,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,296.0201,428.374809,102.699005,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,298.0214,335.235066,80.36959,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,299.9865,288.82271,69.2426453,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,301.9503,237.853752,57.0232964,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,303.966,192.559192,46.1643333,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,307.9588,140.723347,33.7371559,ng/ml,239.741,,30
+Patent 1a - 300 mg ER MD (n=30),Patent 1a - Bupropion 300 mg ER (n=30),bup,312.0098,116.206183,27.8593864,ng/ml,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,287.9913,137.861131,0.0330509655,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,288.5118,202.579867,0.0485667,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,289.0433,554.401871,0.132912859,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,289.5491,570.136226,0.136685029,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,290.0576,511.813782,0.122702748,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,290.5385,444.388607,0.106538169,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,291.0464,383.787754,0.09200966,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,291.5337,338.006891,0.08103411,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,292.0748,304.735462,0.0730575845,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,293.0535,226.843734,0.0543837436,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,294.0507,210.467271,0.050457634,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,294.5503,205.696522,0.04931389,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,295.0364,322.838563,0.07739764,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,295.5228,524.289963,0.1256938,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,296.0522,535.456889,0.12837097,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,296.5478,517.016113,0.12394996,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,297.0327,463.261053,0.111062668,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,297.5364,388.990119,0.09325688,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,298.0237,343.209255,0.08228133,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,299.0004,258.482511,0.0619688556,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,299.9667,222.750811,0.0534025021,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,300.4437,225.964979,0.05417307,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,300.9678,386.384833,0.0926322863,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,301.468,467.062655,0.111974068,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,301.9573,511.286985,0.122576453,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,302.4545,498.542081,0.119520977,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,302.9374,437.951936,0.104995035,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,303.449,389.881956,0.09347069,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,303.96,339.53373,0.081400156,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,304.9672,273.022971,0.0654548,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,305.9565,230.445564,0.05524725,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,307.946,181.744216,0.04357154,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,309.9928,156.944051,0.0376259238,mg/l,239.741,,30
+Patent 1a - 100 mg IR MD (n=30),Patent 1a - Bupropion 100 mg IR (n=30),bup,311.9927,142.417826,0.034143392,mg/l,239.741,,30
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,396.0165,116.718682,0.0279822536,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,396.4876,147.510749,0.0353643745,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,397.0236,290.317718,0.06960106,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,397.5265,372.448476,0.08929117,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,398.0468,403.205501,0.09666489,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,398.5165,424.660066,0.101808429,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,399.0562,419.605816,0.100596718,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,400.0589,387.76246,0.09296256,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,401.0611,352.806612,0.08458221,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,402.0607,299.175735,0.07172469,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,404.0391,218.387776,0.0523565039,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,404.5531,205.569844,0.04928352,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,405.0521,259.688122,0.06225789,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,405.5556,346.487626,0.08306729,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,406.0421,486.21713,0.116566181,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,407.0292,518.197467,0.124233179,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,408.0108,511.271631,0.122572772,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,409.0049,418.734526,0.100387834,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,409.9749,329.327465,0.0789532959,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,411.9506,229.86452,0.05510795,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,413.9564,169.290259,0.0405858159,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,415.9909,138.267238,0.033148326,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Bupropion 150 mg SR (n=49),bup,419.9913,112.067457,0.0268671643,mg/l,239.741,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,395.9983,3474.699077,0.888619542,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,396.5249,3545.381247,0.9066958,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,397.0327,3776.28823,0.965747952,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,397.5396,3983.461797,1.01873052,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,398.0429,4095.701924,1.04743481,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,398.5704,4190.117033,1.07158053,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,399.0711,4237.090834,1.08359361,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,400.0468,4307.328459,1.10155618,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,401.0458,4336.008798,1.10889089,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,402.038,4186.687691,1.07070351,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,403.998,3899.93861,0.9973703,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,404.4957,3869.77829,0.9896571,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,404.9961,3904.885039,0.9986353,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,405.4991,4011.191679,1.02582216,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,405.9781,4141.256745,1.059085,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,406.9542,4223.361304,1.08008242,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,407.9548,4293.574685,1.09803879,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,408.9536,4316.321264,1.103856,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,409.9472,4202.600571,1.07477307,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,411.9815,3903.910612,0.9983861,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,413.9876,3522.178161,0.900761843,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,415.973,3247.270666,0.830457,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Hydroxybupropion 150 mg SR (n=49),ohb,420.0174,3320.407445,0.849161,mg/l,255.74,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,395.9931,321.198063,0.07765188,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,396.5073,320.899681,0.0775797442,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,397.0201,334.993651,0.08098706,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,397.5325,352.948994,0.08532789,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,398.0463,356.862985,0.0862741247,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,398.5591,369.90387,0.08942685,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,399.0728,374.870987,0.0906276852,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,400.0536,382.343202,0.0924341455,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,401.0801,400.000165,0.09670284,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,402.0624,392.377884,0.0948601,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,404.05,378.890952,0.09159954,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,404.5414,372.622592,0.09008412,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,405.0318,375.832137,0.09086005,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,405.5219,382.201012,0.09239977,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,406.0346,397.348081,0.09606168,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,407.0634,392.538872,0.09489902,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,408.0444,397.553842,0.0961114243,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,409.0251,405.728107,0.09808761,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,410.0072,399.509983,0.096584335,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,411.9955,379.002387,0.09162648,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,414.0549,347.970963,0.0841244161,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,416.0203,322.195443,0.0778930038,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Erythrohydrobupropion 150 mg SR (n=49),ehb,420.0172,313.828762,0.0758703,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,396.0152,1580.476263,0.3820912,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,396.5156,1572.551579,0.380175352,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,397.0175,1643.712782,0.397379071,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,397.5204,1763.831955,0.426418722,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,398.022,1816.163193,0.439070165,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,398.5493,1902.368908,0.459911,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,399.0756,1935.850461,0.4680054,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,400.0526,1984.042654,0.4796562,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,401.0555,2077.407066,0.5022277,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,402.0304,2023.917405,0.4892962,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,404.006,1950.812411,0.471622556,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,404.4808,1916.545233,0.463338226,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,405.0064,1919.899023,0.464149028,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,405.483,1976.01588,0.477715671,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,405.9626,2179.006606,0.5267901,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,406.9391,2204.602969,0.5329782,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,407.9398,2184.987405,0.528236,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,408.9418,2233.160008,0.539882064,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,409.942,2190.948568,0.529677153,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,411.9407,2023.673772,0.4892373,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,413.9637,1818.719772,0.439688236,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,415.9626,1658.976989,0.4010693,mg/l,241.757,,49
+Patent 1b - 150 mg SR MD (n=49),Patent 1b - Threohydrobupropion 150 mg SR (n=49),thb,420.0392,1531.498666,0.370250523,mg/l,241.757,,49
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,0.5309,16.37442,3.92561984,ng/ml,239.741,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,0.9653,31.025216,7.43801641,ng/ml,239.741,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,1.4961,21.545288,5.165289,ng/ml,239.741,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,1.9788,36.196087,8.677686,ng/ml,239.741,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,2.9923,215.452898,51.6528931,ng/ml,239.741,0.0435950421,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,4.0058,297.324988,71.28099,ng/ml,239.741,0.0487603322,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,4.971,444.694783,106.611572,ng/ml,239.741,0.03553719,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,5.9846,307.666732,73.76033,ng/ml,239.741,0.03801653,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,8.0116,234.412762,56.19835,ng/ml,239.741,0.02747934,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,11.9691,155.126084,37.1900826,ng/ml,239.741,0.0219008252,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Bupropion (n=30),bup,23.9865,50.846883,12.1900826,ng/ml,239.741,0.00661157025,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Bupropion (n=30),bup,0.4826,28.439783,0.006818182,mg/l,239.741,NaN,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Bupropion (n=30),bup,0.9653,25.854347,0.006198347,mg/l,239.741,0.004545455,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Bupropion (n=30),bup,1.4961,110.311882,0.026446281,mg/l,239.741,NaN,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Bupropion (n=30),bup,1.9788,49.985071,0.011983471,mg/l,239.741,NaN,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Bupropion (n=30),bup,2.9923,113.759129,0.0272727273,mg/l,239.741,0.023966942,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Bupropion (n=30),bup,4.971,193.907606,0.0464876033,mg/l,239.741,0.0322314054,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Bupropion (n=30),bup,6.0328,130.995354,0.0314049572,mg/l,239.741,0.0231404956,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Bupropion (n=30),bup,8.0116,101.69377,0.0243801661,mg/l,239.741,0.0165289249,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Bupropion (n=30),bup,11.9691,74.115797,0.0177685954,mg/l,239.741,0.01446281,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Bupropion (n=30),bup,23.9865,31.025217,0.00743801659,mg/l,239.741,0.00227272743,30
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,0.2413,11.20355,0.00268595037,mg/l,239.741,NaN,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,0.5309,110.311882,0.026446281,mg/l,239.741,NaN,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,0.7239,471.41091,0.113016523,mg/l,239.741,0.05371901,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,1.0135,418.84044,0.100413226,mg/l,239.741,0.05557851,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,1.4961,403.327825,0.0966942161,mg/l,239.741,0.06735537,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,1.9788,309.390362,0.0741735548,mg/l,239.741,0.04628099,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,2.9923,224.932833,0.0539256223,mg/l,239.741,0.03181818,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,4.0058,154.264269,0.03698347,mg/l,239.741,0.0283057839,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,5.9846,93.075652,0.02231405,mg/l,239.741,0.0130165294,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,8.0116,59.464998,0.014256198,mg/l,239.741,0.008884298,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Bupropion (n=32),bup,23.9865,17.23623,0.004132231,mg/l,239.741,NaN,32
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,0.2413,18.098043,4.338843,ng/ml,239.741,NaN,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,0.4826,130.99536,31.4049587,ng/ml,239.741,NaN,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,0.7239,226.656475,54.33885,ng/ml,239.741,0.04979339,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,1.0135,334.382855,80.16528,ng/ml,239.741,0.0359504148,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,1.4961,296.463183,71.07438,ng/ml,239.741,0.0278925616,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,1.9788,235.274554,56.4049568,ng/ml,239.741,NaN,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,2.9923,162.882391,39.0495872,ng/ml,239.741,0.03698347,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,4.0058,121.515427,29.13223,ng/ml,239.741,0.012190083,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,5.9846,67.2213,16.1157017,ng/ml,239.741,0.0107438015,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,8.0116,44.8142,10.7438011,ng/ml,239.741,0.006198347,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Bupropion (n=30),bup,23.9865,16.37442,3.92561984,ng/ml,239.741,0.00330578513,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,0.4826,45.676011,0.0109504126,mg/l,239.741,0.00640495867,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,0.7239,96.522896,0.0231404956,mg/l,239.741,NaN,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,0.9653,144.784356,0.0347107463,mg/l,239.741,0.0103305783,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,1.4961,146.507967,0.0351239666,mg/l,239.741,0.0231404956,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,2.027,184.427672,0.0442148745,mg/l,239.741,NaN,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,2.9923,206.834778,0.0495867766,mg/l,239.741,0.02231405,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,4.0058,188.73674,0.0452479348,mg/l,239.741,0.0206611566,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,5.0193,184.427672,0.0442148745,mg/l,239.741,0.02623967,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,5.9846,138.751661,0.0332644619,mg/l,239.741,0.0173553731,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,8.0116,112.897323,0.0270661172,mg/l,239.741,0.0115702478,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Bupropion (n=30),bup,23.9865,22.407101,0.00537190074,mg/l,239.741,NaN,30
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Burporpion (n=32),bup,0.4826,46.537825,0.0111570247,mg/l,239.741,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Burporpion (n=32),bup,0.9653,170.638689,0.04090909,mg/l,239.741,0.0297520664,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Burporpion (n=32),bup,1.4961,170.638689,0.04090909,mg/l,239.741,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Burporpion (n=32),bup,1.9788,217.176526,0.0520661175,mg/l,239.741,0.0392562,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Burporpion (n=32),bup,2.9923,230.9655,0.0553719,mg/l,239.741,0.033677686,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Burporpion (n=32),bup,4.0058,227.518258,0.0545454547,mg/l,239.741,0.0256198347,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Burporpion (n=32),bup,4.971,213.729275,0.05123967,mg/l,239.741,0.04090909,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Burporpion (n=32),bup,5.9846,179.256806,0.0429752059,mg/l,239.741,0.02376033,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Burporpion (n=32),bup,7.9633,158.573335,0.03801653,mg/l,239.741,0.0150826443,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Burporpion (n=32),bup,23.9865,29.301594,0.00702479342,mg/l,239.741,0.00330578513,32
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,0.4826,76.240657,19.4977856,ng/ml,255.74,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,1.0135,30.034199,7.680946,ng/ml,255.74,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,1.4961,66.999361,17.1344166,ng/ml,255.74,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,2.027,90.102585,23.0428352,ng/ml,255.74,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,3.0405,323.445179,82.71787,ng/ml,255.74,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,4.0058,785.50974,200.886261,ng/ml,255.74,0.09453471,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,5.0193,1067.369062,272.968964,ng/ml,255.74,0.05672083,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,6.0328,1229.091656,314.3279,ng/ml,255.74,0.115214176,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,8.0116,1423.158868,363.958649,ng/ml,255.74,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,12.0174,1536.364597,392.909882,ng/ml,255.74,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Hydroxyburpopion (n=30),ohb,23.9865,1298.401353,332.053162,ng/ml,255.74,0.138257027,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Hydroxyburpopion (n=30),ohb,1.0135,43.896135,0.0112259975,mg/l,255.74,NaN,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Hydroxyburpopion (n=30),ohb,1.4961,30.034197,0.00768094556,mg/l,255.74,NaN,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Hydroxyburpopion (n=30),ohb,2.027,41.585811,0.0106351553,mg/l,255.74,NaN,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Hydroxyburpopion (n=30),ohb,2.9923,194.067115,0.0496307239,mg/l,255.74,0.0236336775,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Hydroxyburpopion (n=30),ohb,4.0058,499.029714,0.127621859,mg/l,255.74,0.0177252572,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Hydroxyburpopion (n=30),ohb,5.0193,674.61421,0.172525838,mg/l,255.74,NaN,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Hydroxyburpopion (n=30),ohb,8.0116,755.475588,0.193205327,mg/l,255.74,0.09335303,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Hydroxyburpopion (n=30),ohb,12.0174,850.198823,0.217429847,mg/l,255.74,0.109305762,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Hydroxyburpopion (n=30),ohb,24.0347,739.303277,0.18906942,mg/l,255.74,0.108124077,30
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,0.2896,20.792905,0.00531757763,mg/l,255.74,NaN,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,0.5309,267.997458,0.06853767,mg/l,255.74,0.06322008,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,0.7722,464.374873,0.11875923,mg/l,255.74,0.08212703,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,1.0618,623.787174,0.159527332,mg/l,255.74,0.09926145,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,1.4961,905.646536,0.231610045,mg/l,255.74,0.101624817,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,2.027,870.991691,0.222747415,mg/l,255.74,0.1506647,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,2.9923,942.611637,0.2410635,mg/l,255.74,0.145347118,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,4.0541,954.163213,0.2440177,mg/l,255.74,0.145347118,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,6.0328,884.853664,0.226292476,mg/l,255.74,0.182570159,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,8.0116,866.371014,0.221565723,mg/l,255.74,0.121713445,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Hydroxyburpopion (n=32),ohb,23.9865,492.098757,0.125849336,mg/l,255.74,0.106351547,32
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,0.2413,36.965164,9.453471,ng/ml,255.74,0.00531757763,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,0.4826,194.067122,49.6307259,ng/ml,255.74,0.0496307239,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,0.7722,376.582606,96.3072357,ng/ml,255.74,0.08271787,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,1.0135,538.305244,137.666183,ng/ml,255.74,0.07680946,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,1.4961,787.820099,201.477112,ng/ml,255.74,0.08212703,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,2.027,746.234257,190.841949,ng/ml,255.74,0.0892171338,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,2.9923,725.441339,185.524368,ng/ml,255.74,0.09217134,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,3.9575,706.958778,180.797638,ng/ml,255.74,0.095125556,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,6.0328,704.648471,180.2068,ng/ml,255.74,0.0892171338,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,8.0116,704.648471,180.2068,ng/ml,255.74,0.103988186,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Hydroxyburpopion (n=30),ohb,23.9865,425.099398,108.71492,ng/ml,255.74,0.062038403,30
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Hydroxyburpopion (n=32),ohb,0.5309,66.999362,0.0171344168,mg/l,255.74,0.0106351553,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Hydroxyburpopion (n=32),ohb,1.0135,210.239367,0.0537666157,mg/l,255.74,0.03840473,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Hydroxyburpopion (n=32),ohb,1.4961,328.065848,0.08389956,mg/l,255.74,0.0626292452,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Hydroxyburpopion (n=32),ohb,2.027,489.788418,0.12525849,mg/l,255.74,0.08212703,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Hydroxyburpopion (n=32),ohb,2.9923,665.372973,0.170162484,mg/l,255.74,0.0974889249,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Hydroxyburpopion (n=32),ohb,4.0058,854.819442,0.218611524,mg/l,255.74,0.1098966,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Hydroxyburpopion (n=32),ohb,5.0193,1136.678803,0.290694237,mg/l,255.74,0.127031013,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Hydroxyburpopion (n=32),ohb,6.0328,1014.231739,0.259379625,mg/l,255.74,0.136484489,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Hydroxyburpopion (n=32),ohb,8.0116,965.714867,0.24697192,mg/l,255.74,0.166617423,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Hydroxyburpopion (n=32),ohb,24.0347,600.683964,0.153618917,mg/l,255.74,0.135302812,32
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Hydroxyburpopion (n=30),ohb,0.7722,92.41291,0.0236336775,mg/l,255.74,NaN,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Hydroxyburpopion (n=30),ohb,1.0135,136.309048,0.0348596759,mg/l,255.74,NaN,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Hydroxyburpopion (n=30),ohb,1.4961,244.89421,0.0626292452,mg/l,255.74,0.0202245228,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Hydroxyburpopion (n=30),ohb,2.027,330.376163,0.0844904,mg/l,255.74,0.0290871486,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Hydroxyburpopion (n=30),ohb,3.0405,457.443916,0.116986707,mg/l,255.74,0.03854062,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Hydroxyburpopion (n=30),ohb,4.0541,549.856812,0.140620381,mg/l,255.74,0.0544933528,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Hydroxyburpopion (n=30),ohb,5.0193,762.406546,0.19497785,mg/l,255.74,0.08876219,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Hydroxyburpopion (n=30),ohb,6.0328,672.303902,0.171935,mg/l,255.74,0.06512851,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Hydroxyburpopion (n=30),ohb,8.0598,736.992938,0.188478574,mg/l,255.74,0.08403545,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Hydroxyburpopion (n=30),ohb,23.9865,519.822585,0.132939428,mg/l,255.74,0.0574475639,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Erythrohydrobupropion (n=30),ehb,2.0138,48.999476,11.8459663,ng/ml,241.757,0.0051711495,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Erythrohydrobupropion (n=30),ehb,2.9961,61.28727,14.8166265,ng/ml,241.757,0.00509779947,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Erythrohydrobupropion (n=30),ehb,4.0275,63.866183,15.4400969,ng/ml,241.757,0.008435208,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Erythrohydrobupropion (n=30),ehb,5.0098,73.726764,17.8239613,ng/ml,241.757,0.009902201,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Erythrohydrobupropion (n=30),ehb,5.9921,88.593475,21.4180927,ng/ml,241.757,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Erythrohydrobupropion (n=30),ehb,8.0059,92.84111,22.4449883,ng/ml,241.757,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Erythrohydrobupropion (n=30),ehb,11.9843,90.868996,21.9682159,ng/ml,241.757,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Erythrohydrobupropion (n=30),ehb,23.9686,88.138367,21.3080673,ng/ml,241.757,NaN,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Erythrohydrobupropion (n=30),ehb,2.0138,20.631357,0.004987775,mg/l,241.757,NaN,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Erythrohydrobupropion (n=30),ehb,3.0452,29.581726,0.00715158926,mg/l,241.757,0.004621027,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Erythrohydrobupropion (n=30),ehb,4.0275,35.042969,0.008471883,mg/l,241.757,0.00366748171,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Erythrohydrobupropion (n=30),ehb,5.0098,45.055241,0.01089242,mg/l,241.757,NaN,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Erythrohydrobupropion (n=30),ehb,6.0413,42.172921,0.0101955989,mg/l,241.757,0.003814181,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Erythrohydrobupropion (n=30),ehb,8.0059,45.055241,0.01089242,mg/l,241.757,0.005391198,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Erythrohydrobupropion (n=30),ehb,11.9843,51.881795,0.012542787,mg/l,241.757,0.00495110033,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Erythrohydrobupropion (n=30),ehb,24.0177,38.228692,0.009242054,mg/l,241.757,0.00447432743,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Erythrohydrobupropion (n=30),ehb,0.7367,26.0926,6.30806875,ng/ml,241.757,0.000366748165,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Erythrohydrobupropion (n=30),ehb,1.0314,34.587859,8.361857,ng/ml,241.757,0.00322738383,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Erythrohydrobupropion (n=30),ehb,1.5226,45.206945,10.9290953,ng/ml,241.757,0.003814181,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Erythrohydrobupropion (n=30),ehb,2.0138,44.145038,10.6723719,ng/ml,241.757,0.00355745712,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Erythrohydrobupropion (n=30),ehb,2.9961,41.869522,10.12225,ng/ml,241.757,0.00388753065,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Erythrohydrobupropion (n=30),ehb,4.0275,43.538234,10.5256729,ng/ml,241.757,0.00447432743,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Erythrohydrobupropion (n=30),ehb,5.9921,42.17292,10.1955986,ng/ml,241.757,0.00744498754,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Erythrohydrobupropion (n=30),ehb,8.055,46.572255,11.2591686,ng/ml,241.757,0.007371638,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Erythrohydrobupropion (n=30),ehb,23.9686,33.525954,8.105134,ng/ml,241.757,NaN,30
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Erythrohydrobupropion (n=32),ehb,0.5403,21.086461,0.00509779947,mg/l,241.757,0.000256723724,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Erythrohydrobupropion (n=32),ehb,0.7859,34.436161,0.008325183,mg/l,241.757,0.00645476766,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Erythrohydrobupropion (n=32),ehb,1.0314,23.665381,0.0057212715,mg/l,241.757,NaN,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Erythrohydrobupropion (n=32),ehb,1.5226,31.553841,0.007628362,mg/l,241.757,0.00630806852,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Erythrohydrobupropion (n=32),ehb,2.0138,38.228692,0.009242054,mg/l,241.757,0.00308068469,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Erythrohydrobupropion (n=32),ehb,3.0452,37.015081,0.008948655,mg/l,241.757,0.002567237,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Erythrohydrobupropion (n=32),ehb,4.0275,33.829358,0.008178484,mg/l,241.757,0.00231051352,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Erythrohydrobupropion (n=32),ehb,5.9921,30.947036,0.00748166256,mg/l,241.757,0.00363080669,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Erythrohydrobupropion (n=32),ehb,8.0059,36.863379,0.00891198,mg/l,241.757,0.00293398532,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Erythrohydrobupropion (n=32),ehb,23.9686,26.092599,0.00630806852,mg/l,241.757,0.00179706607,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Erythrohydrobupropion (n=32),ehb,0.9823,21.693265,0.00524449861,mg/l,241.757,0.0004400978,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Erythrohydrobupropion (n=32),ehb,1.5717,32.312348,0.00781173632,mg/l,241.757,0.00579462061,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Erythrohydrobupropion (n=32),ehb,2.0138,38.380394,0.009278729,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Erythrohydrobupropion (n=32),ehb,2.9961,48.089266,0.0116259167,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Erythrohydrobupropion (n=32),ehb,4.0275,46.420554,0.0112224938,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Erythrohydrobupropion (n=32),ehb,5.0098,62.652581,0.0151467,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Erythrohydrobupropion (n=32),ehb,5.9921,55.826027,0.0134963328,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Erythrohydrobupropion (n=32),ehb,8.0059,56.736235,0.013716382,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Erythrohydrobupropion (n=32),ehb,24.0177,50.97159,0.0123227388,mg/l,241.757,NaN,32
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Erythrohydrobupropion (n=30),ehb,0.9823,36.104878,0.008728607,mg/l,241.757,0.002200489,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Erythrohydrobupropion (n=30),ehb,1.5226,28.823219,0.006968215,mg/l,241.757,0.00542787276,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Erythrohydrobupropion (n=30),ehb,2.0138,33.374256,0.00806846,mg/l,241.757,0.00315403426,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Erythrohydrobupropion (n=30),ehb,2.9961,30.947036,0.00748166256,mg/l,241.757,0.005574572,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Erythrohydrobupropion (n=30),ehb,4.0275,31.25044,0.00755501259,mg/l,241.757,0.00744498754,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Erythrohydrobupropion (n=30),ehb,5.0098,55.522627,0.0134229837,mg/l,241.757,0.0103789736,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Erythrohydrobupropion (n=30),ehb,5.9921,44.296738,0.0107090464,mg/l,241.757,0.00795843452,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Erythrohydrobupropion (n=30),ehb,8.0059,47.027365,0.0113691948,mg/l,241.757,0.009608801,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Erythrohydrobupropion (n=30),ehb,23.9686,39.745699,0.009608801,mg/l,241.757,0.005391198,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Threohyrobupropion (n=30),thb,1.0,241.289129,58.3333359,ng/ml,241.757,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Threohyrobupropion (n=30),thb,1.45,68.939745,16.666666,ng/ml,241.757,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Threohyrobupropion (n=30),thb,1.95,91.919661,22.2222214,ng/ml,241.757,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Threohyrobupropion (n=30),thb,2.95,95.455037,23.0769234,ng/ml,241.757,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Threohyrobupropion (n=30),thb,4.0,241.289129,58.3333359,ng/ml,241.757,0.0519230776,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Threohyrobupropion (n=30),thb,4.95,448.992191,108.547005,ng/ml,241.757,0.0463675261,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Threohyrobupropion (n=30),thb,6.0,465.785206,112.606834,ng/ml,241.757,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Threohyrobupropion (n=30),thb,8.0,467.552902,113.034187,ng/ml,241.757,0.06025641,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Threohyrobupropion (n=30),thb,12.0,501.138941,121.153847,ng/ml,241.757,NaN,30
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 - ER 300 Threohyrobupropion (n=30),thb,24.0,306.693474,74.1452942,ng/ml,241.757,0.0514957234,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Threohyrobupropion (n=30),thb,1.45,32.702184,0.007905982,mg/l,241.757,0.00149572652,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Threohyrobupropion (n=30),thb,2.0,49.495205,0.0119658122,mg/l,241.757,0.00534188049,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Threohyrobupropion (n=30),thb,2.95,88.384295,0.021367522,mg/l,241.757,0.01880342,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Threohyrobupropion (n=30),thb,3.95,139.647189,0.0337606855,mg/l,241.757,0.0207264964,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Threohyrobupropion (n=30),thb,4.95,242.172967,0.05854701,mg/l,241.757,0.0267094,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Threohyrobupropion (n=30),thb,6.05,257.198291,0.0621794872,mg/l,241.757,0.0228632465,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Threohyrobupropion (n=30),thb,8.0,264.269039,0.06388889,mg/l,241.757,0.025641026,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Threohyrobupropion (n=30),thb,12.0,261.617492,0.06324786,mg/l,241.757,0.0271367524,30
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 - ER 150 Threohyrobupropion (n=30),thb,24.0,178.536275,0.0431623943,mg/l,241.757,0.0211538468,30
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Threohyrobupropion (n=32),thb,0.45,87.500452,0.0211538468,mg/l,241.757,0.0194444451,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Threohyrobupropion (n=32),thb,0.75,116.667267,0.0282051284,mg/l,241.757,0.01837607,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Threohyrobupropion (n=32),thb,0.95,190.026233,0.0459401719,mg/l,241.757,0.03247863,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Threohyrobupropion (n=32),thb,1.5,253.662904,0.0613247827,mg/l,241.757,0.0275641028,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Threohyrobupropion (n=32),thb,2.0,292.551984,0.07072649,mg/l,241.757,0.0297008548,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Threohyrobupropion (n=32),thb,2.95,271.339792,0.0655982941,mg/l,241.757,0.02905983,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Threohyrobupropion (n=32),thb,4.0,266.920544,0.06452991,mg/l,241.757,0.0279914532,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Threohyrobupropion (n=32),thb,6.0,247.476035,0.0598290637,mg/l,241.757,0.0292735044,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Threohyrobupropion (n=32),thb,8.0,225.379948,0.05448718,mg/l,241.757,0.0269230772,32
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 - IR 100 Threohyrobupropion (n=32),thb,24.0,110.480358,0.0267094,mg/l,241.757,0.0217948724,32
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Threohyrobupropion (n=30),thb,0.45,63.636693,15.3846159,ng/ml,241.757,0.002991453,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Threohyrobupropion (n=30),thb,0.75,139.647187,33.760685,ng/ml,241.757,0.01880342,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Threohyrobupropion (n=30),thb,0.95,127.273385,30.7692318,ng/ml,241.757,0.013888889,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Threohyrobupropion (n=30),thb,1.5,190.026242,45.9401741,ng/ml,241.757,0.0173076931,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Threohyrobupropion (n=30),thb,2.0,187.374697,45.2991447,ng/ml,241.757,0.0194444451,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Threohyrobupropion (n=30),thb,3.0,181.187793,43.8034172,ng/ml,241.757,0.0162393153,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Threohyrobupropion (n=30),thb,4.0,171.465521,41.45299,ng/ml,241.757,0.0153846163,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Threohyrobupropion (n=30),thb,6.0,161.743246,39.102562,ng/ml,241.757,0.0153846163,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Threohyrobupropion (n=30),thb,7.95,153.788661,37.1794853,ng/ml,241.757,0.0177350417,30
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 - IR 75 Threohyrobupropion (n=30),thb,24.0,74.242802,17.9487171,ng/ml,241.757,0.0132478634,30
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Threohyrobupropion (n=32),thb,0.95,76.010498,0.01837607,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Threohyrobupropion (n=32),thb,1.5,99.874254,0.0241453,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Threohyrobupropion (n=32),thb,1.95,158.207858,0.0382478572,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Threohyrobupropion (n=32),thb,3.0,215.657676,0.0521367528,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Threohyrobupropion (n=32),thb,3.95,263.385217,0.06367522,mg/l,241.757,0.0525641069,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Threohyrobupropion (n=32),thb,4.95,320.834993,0.0775641054,mg/l,241.757,0.04871795,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Threohyrobupropion (n=32),thb,6.0,304.041993,0.07350428,mg/l,241.757,0.0630341843,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Threohyrobupropion (n=32),thb,7.95,339.395674,0.08205128,mg/l,241.757,NaN,32
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 - SR 150 Threohyrobupropion (n=32),thb,24.0,228.915303,0.055341877,mg/l,241.757,0.0346153863,32
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Threohyrobupropion (n=30),thb,1.0,50.379048,0.0121794874,mg/l,241.757,0.01111111,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Threohyrobupropion (n=30),thb,1.45,76.010498,0.01837607,mg/l,241.757,0.0141025642,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Threohyrobupropion (n=30),thb,2.0,114.899581,0.027777778,mg/l,241.757,0.0155982906,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Threohyrobupropion (n=30),thb,3.0,149.369449,0.03611111,mg/l,241.757,0.01880342,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Threohyrobupropion (n=30),thb,4.0,203.283876,0.0491453,mg/l,241.757,0.03183761,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Threohyrobupropion (n=30),thb,5.0,289.900479,0.07008547,mg/l,241.757,0.0440170951,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Threohyrobupropion (n=30),thb,6.0,256.314448,0.061965812,mg/l,241.757,0.03675214,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Threohyrobupropion (n=30),thb,8.0,256.314448,0.061965812,mg/l,241.757,0.0489316247,30
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 - SR 100 Threohyrobupropion (n=30),thb,24.0,144.066397,0.03482906,mg/l,241.757,0.023504274,30
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,0.25,4.61097,1.10543847,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,0.5,23.322151,5.59127569,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,1.0,225.523201,54.0671577,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,1.5,248.898812,59.67125,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,2.0,201.70655,48.35733,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,2.5,173.332388,41.55488,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,3.0,144.958209,34.7524261,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,4.0,116.437015,27.9147263,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,5.0,87.915827,21.0770283,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,6.0,68.803699,16.4950676,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,8.0,44.706358,10.717947,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,12.0,24.712127,5.92451,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,18.0,19.406169,4.65245438,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) male,"Findlay, 1981 - 50 mg male (n=12)",bup,24.0,14.126943,3.38680744,ng/ml,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,0.25,4.669218,0.001119403,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,0.5,65.369055,0.0156716425,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,1.0,382.875854,0.09179104,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,1.5,513.613983,0.12313433,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,2.0,438.906482,0.105223879,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,2.5,373.537442,0.08955224,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,3.0,326.845262,0.07835821,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,4.0,233.46089,0.0559701473,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,5.0,163.422632,0.0391791053,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,6.0,121.399664,0.0291044768,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,8.0,79.376711,0.019029852,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,12.0,46.69218,0.01119403,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,18.0,23.34609,0.005597015,mg/l,239.741,,12
+Findlay 1981 - 100 mg IR (n=12) male,"Findlay, 1981 - 100 mg male (n=12)",bup,24.0,18.676872,0.004477612,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,0.25,4.806912,0.0011524139,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,0.5,103.890907,0.02490691,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,1.0,504.605295,0.120974578,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,1.5,853.528228,0.204625711,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,2.0,825.383026,0.197878152,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,2.5,764.272277,0.1832274,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,3.0,656.02974,0.157277226,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,4.0,486.622881,0.116663456,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,5.0,350.235129,0.08396572,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,6.0,260.979163,0.0625674054,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,8.0,157.878276,0.0378498957,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,12.0,88.345423,0.02118002,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,18.0,51.242491,0.0122849261,mg/l,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) male,"Findlay, 1981 - 200 mg male (n=12)",bup,24.0,32.978902,0.007906395,mg/l,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,0.25,9.259072,2.21977925,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,0.5,83.83429,20.0985165,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,1.0,205.154594,49.1839676,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,1.5,307.745108,73.77912,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,2.0,284.253525,68.1472244,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,2.5,246.741049,59.1539459,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,3.0,185.89572,44.5668259,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,4.0,134.243321,32.1836281,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,5.0,91.942588,22.042408,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,6.0,72.961493,17.4918613,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,8.0,49.033401,11.7553167,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,12.0,24.510088,5.876073,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,18.0,19.258871,4.617141,ng/ml,239.741,,12
+Findlay 1981 - 50 mg IR (n=12) female,"Findlay, 1981 - 50 mg female (n=12)",bup,24.0,14.007655,3.35820913,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,0.25,4.655322,1.11607146,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,0.5,139.659647,33.4821434,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,1.0,730.885501,175.223221,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,1.5,1052.102736,252.232162,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,2.0,1033.48129,247.767838,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,2.5,884.511093,212.053574,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,3.0,735.540767,176.339279,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,4.0,512.085375,122.76786,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,5.0,349.149123,83.70536,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,6.0,260.698003,62.5,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,8.0,176.902212,42.4107132,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,12.0,93.106429,22.3214283,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,18.0,55.86386,13.3928576,ng/ml,239.741,,12
+Findlay 1981 - 200 mg IR (n=12) female,"Findlay, 1981 - 200 mg female (n=12)",bup,24.0,41.897891,10.0446424,ng/ml,239.741,,12
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,384.5557,1571.13373,1.57113373,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,384.9529,1547.61922,1.54761922,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,385.2203,1676.088,1.676088,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,385.4309,1807.91581,1.80791581,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,385.7642,1851.94731,1.85194731,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,386.0494,1821.63835,1.82163835,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,386.5483,1896.13116,1.89613116,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,387.1204,1822.00015,1.82200015,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,388.2508,1795.355,1.795355,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,389.2079,1805.81343,1.80581343,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,390.3417,1748.76416,1.74876416,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,391.1865,1755.80621,1.75580621,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,392.096,1688.546,1.688546,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,393.0592,1644.95242,1.64495242,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,393.9112,1587.80777,1.58780777,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,395.8978,1466.85731,1.46685731,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,397.8306,1322.24011,1.32224011,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,400.0343,1275.68722,1.27568722,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,403.9378,1152.006,1.152006,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,408.0598,1089.20944,1.08920944,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,412.0002,1137.83789,1.13783789,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,420.0863,914.218366,0.914218366,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Threohydrobupropion (n=8),thb,431.7731,752.626061,0.752626061,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,384.4203,390.151739,0.390151739,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,384.9868,383.376032,0.383376032,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,385.1538,394.460678,0.394460678,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,385.4826,439.6279,0.4396279,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,385.7633,447.3131,0.4473131,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,386.2189,431.160152,0.431160152,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,386.6085,457.59216,0.45759216,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,387.3464,442.310244,0.442310244,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,388.0812,440.656751,0.440656751,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,388.9288,439.862728,0.439862728,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,390.3499,401.629061,0.401629061,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,391.2473,430.651039,0.430651039,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,392.2066,435.827136,0.435827136,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,393.231,402.677178,0.402677178,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,394.1901,408.705056,0.408705056,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,396.1224,358.5812,0.3585812,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,398.4453,329.778641,0.329778641,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,400.1988,320.528477,0.320528477,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,404.0451,300.347626,0.300347626,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,408.1131,299.773037,0.299773037,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,412.068,299.19076,0.29919076,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,415.9197,255.1602,0.2551602,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,420.4504,206.917,0.206917,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Erythrohydrobupropion (n=8),ehb,432.1529,173.642889,0.173642889,µmol/l,241.757,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,384.2786,105.228312,0.105228312,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,384.8365,114.333652,0.114333652,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,385.0479,139.0151,0.1390151,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,385.0806,180.796266,0.180796266,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,385.3066,279.472172,0.279472172,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,385.7516,289.071769,0.289071769,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,386.2194,258.404762,0.258404762,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,386.504,252.890766,0.252890766,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,387.1477,209.654018,0.209654018,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,388.1338,158.391148,0.158391148,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,389.1649,127.266139,0.127266139,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,390.1333,107.209906,0.107209906,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,391.0444,89.16247,0.08916247,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,392.0067,80.179565,0.0801795647,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,393.0258,70.194535,0.070194535,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,394.0449,60.209494,0.0602094941,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,396.0212,50.301548,0.0503015481,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,398.1101,40.402666,0.0404026657,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,400.0808,40.561374,0.0405613743,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,404.2478,39.890263,0.0398902632,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,407.913,30.621683,0.0306216832,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,411.9736,18.868182,0.0188681819,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,415.8062,12.129869,0.0121298693,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,419.7481,11.440621,0.0114406208,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Bupropion (n=8),bup,431.9105,10.91008,0.01091008,µmol/l,239.741,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,384.6211,3031.31032,3.03131032,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,384.7852,3133.856,3.133856,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,384.9469,3277.35543,3.27735543,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,385.4341,3673.72537,3.67372537,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,386.0038,3612.83636,3.61283636,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,386.5576,3831.79569,3.83179569,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,387.0191,3682.066,3.682066,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,388.1605,3526.16024,3.52616024,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,389.1801,3520.30849,3.52030849,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,390.0988,3295.93062,3.29593062,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,391.1784,3228.703,3.228703,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,392.2628,3079.56862,3.07956862,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,393.1233,2882.43866,2.88243866,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,394.2654,2712.88157,2.71288157,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,396.1537,2366.56332,2.36656332,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,398.0985,2020.299,2.020299,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,404.2265,1800.899,1.800899,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,408.1388,1709.07462,1.70907462,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,412.2159,1706.14493,1.70614493,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,419.8955,1085.49738,1.08549738,µmol/l,255.74,,8
+Posner 1985 - 100 mg IR (n=8),Posner 1985 - Hydroxybupropion (n=8),ohb,432.1413,824.162364,0.824162364,µmol/l,255.74,,8
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Bupropion (n=42),bup,144.0,71.348925,0.0171052627,mg/l,239.741,NaN,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Bupropion (n=42),bup,148.0,214.046792,0.0513157919,mg/l,239.741,0.03026316,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Bupropion (n=42),bup,152.0,186.604893,0.0447368436,mg/l,239.741,NaN,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Bupropion (n=42),bup,156.0,120.744338,0.0289473683,mg/l,239.741,0.0197368413,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Bupropion (n=42),bup,160.0,71.348925,0.0171052627,mg/l,239.741,NaN,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Bupropion (n=42),bup,168.0,60.372169,0.0144736841,mg/l,239.741,NaN,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Hydroxybupropion (n=42),ohb,144.0,1456.042954,0.372368425,mg/l,255.74,0.159210533,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Hydroxybupropion (n=42),ohb,148.0,1594.958673,0.407894731,mg/l,255.74,0.15,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Hydroxybupropion (n=42),ohb,152.0,1708.149292,0.4368421,mg/l,255.74,0.177631572,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Hydroxybupropion (n=42),ohb,156.0,1641.263909,0.419736832,mg/l,255.74,0.185526311,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Hydroxybupropion (n=42),ohb,160.0,1450.897877,0.371052623,mg/l,255.74,0.16842106,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Hydroxybupropion (n=42),ohb,168.0,1486.913076,0.38026315,mg/l,255.74,0.159210533,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Threohydrobupropion (n=42),thb,144.0,663.998561,0.1605263,mg/l,241.757,0.08421053,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Threohydrobupropion (n=42),thb,148.0,778.293493,0.1881579,mg/l,241.757,0.08552632,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Threohydrobupropion (n=42),thb,152.0,832.71959,0.20131579,mg/l,241.757,0.09342105,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Threohydrobupropion (n=42),thb,156.0,810.949118,0.196052626,mg/l,241.757,0.0986842141,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Threohydrobupropion (n=42),thb,160.0,729.31001,0.1763158,mg/l,241.757,0.09210526,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Threohydrobupropion (n=42),thb,168.0,674.883871,0.1631579,mg/l,241.757,0.08026315,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Erythrohydrobupropion (n=42),ehb,144.0,103.409622,0.025,mg/l,241.757,NaN,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Erythrohydrobupropion (n=42),ehb,148.0,152.393138,0.0368421078,mg/l,241.757,0.0197368413,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Erythrohydrobupropion (n=42),ehb,152.0,146.950519,0.0355263166,mg/l,241.757,NaN,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Erythrohydrobupropion (n=42),ehb,156.0,119.737457,0.0289473683,mg/l,241.757,NaN,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Erythrohydrobupropion (n=42),ehb,160.0,108.852227,0.0263157878,mg/l,241.757,NaN,42
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 - Erythrohydrobupropion (n=42),ehb,168.0,125.180078,0.03026316,mg/l,241.757,NaN,42
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Bupropion (n=30),bup,0.5797,56.806937,13.6189518,ng/ml,239.741,0.011615607,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Bupropion (n=30),bup,1.0507,123.236858,29.5449276,ng/ml,239.741,0.01223077,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Bupropion (n=30),bup,2.1377,67.114421,16.0900784,ng/ml,239.741,0.00553846173,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Bupropion (n=30),bup,3.2246,48.211635,11.5583057,ng/ml,239.741,0.006769454,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Bupropion (n=30),bup,4.2391,29.30699,7.026087,ng/ml,239.741,0.00253846147,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Bupropion (n=30),bup,6.413,19.095301,4.57792664,ng/ml,239.741,0.00169230776,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Bupropion (n=30),bup,8.5145,12.090342,2.89855075,ng/ml,239.741,0.001077146,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Bupropion (n=30),bup,12.6812,7.384409,1.77034569,ng/ml,239.741,0.0006920847,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Bupropion (n=30),bup,25.4348,2.898892,0.6949833,ng/ml,239.741,NaN,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Hydroxybupropion (n=30),ohb,0.5072,39.415206,10.0800447,ng/ml,255.74,0.0106153851,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Hydroxybupropion (n=30),ohb,1.0507,100.187108,25.621851,ng/ml,255.74,0.0127687855,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Hydroxybupropion (n=30),ohb,2.1377,117.057291,29.9362316,ng/ml,255.74,0.0141534,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Hydroxybupropion (n=30),ohb,3.2246,135.431404,34.6352272,ng/ml,255.74,0.0143076917,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Hydroxybupropion (n=30),ohb,4.2029,117.708552,30.1027851,ng/ml,255.74,0.011769454,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Hydroxybupropion (n=30),ohb,6.3768,118.663233,30.3469353,ng/ml,255.74,0.0109230764,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Hydroxybupropion (n=30),ohb,8.4783,103.674482,26.5137119,ng/ml,255.74,0.01123077,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Hydroxybupropion (n=30),ohb,12.6812,101.67011,26.0011139,ng/ml,255.74,0.009846154,30
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 - Hydroxybupropion (n=30),ohb,25.3986,64.377849,16.4639912,ng/ml,255.74,0.007923077,30
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,0.4908,25.668727,6.15384626,ng/ml,239.741,0.009010989,24
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,0.9816,150.345401,36.0439568,ng/ml,239.741,0.0221978035,24
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,2.0123,330.943226,79.34066,ng/ml,239.741,0.0285714287,24
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,2.9693,328.193008,78.68132,ng/ml,239.741,0.0237362646,24
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,4.0245,288.773192,69.2307739,ng/ml,239.741,0.0261538457,24
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,4.9816,301.607526,72.30769,ng/ml,239.741,0.0210989,24
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,6.0123,232.852023,55.8241768,ng/ml,239.741,0.01736264,24
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,8.0,156.762575,37.5824165,ng/ml,239.741,0.0103296712,24
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,10.0123,110.925568,26.5934067,ng/ml,239.741,0.008131868,24
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,12.0,77.006179,18.4615383,ng/ml,239.741,0.00637362665,24
+Dennison 2018 - 150 mg SR (n=24),Dennison 2018 - Bupropion (n=24),bup,24.0245,26.585468,6.37362671,ng/ml,239.741,0.00241758232,24
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,193.1779,308.097655,73.86364,ng/ml,239.741,0.0545454547,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,194.0192,407.636866,97.72727,ng/ml,239.741,0.0170454551,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,195.0288,407.636866,97.72727,ng/ml,239.741,0.0170454551,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,196.0385,393.416979,94.31818,ng/ml,239.741,0.0136363637,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,197.0481,336.53743,80.68182,ng/ml,239.741,0.0170454551,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,198.0577,251.218073,60.227272,ng/ml,239.741,0.0102272723,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,199.0673,194.338507,46.5909081,ng/ml,239.741,0.0136363637,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,201.0024,137.458924,32.95454,ng/ml,239.741,0.006818182,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,204.0312,94.799271,22.727272,ng/ml,239.741,0.003409091,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,215.9784,52.139589,12.4999971,ng/ml,239.741,NaN,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Bupropion (n=13),bup,222.0361,37.919722,9.090912,ng/ml,239.741,NaN,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,193.5144,542.098882,138.636368,ng/ml,255.74,0.07840909,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,194.0192,782.044322,200.000015,ng/ml,255.74,0.08181818,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,195.0288,1088.641198,278.4091,ng/ml,255.74,0.102272727,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,196.0385,1381.907871,353.409119,ng/ml,255.74,0.126136377,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,197.0481,1421.89862,363.636353,ng/ml,255.74,0.126136377,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,198.0577,1421.89862,363.636353,ng/ml,255.74,0.119318187,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,199.0673,1395.238039,356.818176,ng/ml,255.74,0.115909092,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,201.0024,1355.247126,346.5909,ng/ml,255.74,0.119318187,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,204.0312,1235.274498,315.9091,ng/ml,255.74,NaN,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,216.0625,942.007852,240.909088,ng/ml,255.74,0.06818182,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,222.0361,768.713975,196.590912,ng/ml,255.74,0.0579545461,13
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 - Hydroxybupropion (n=13),ohb,228.0938,408.795871,104.545456,ng/ml,255.74,0.04090909,13
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,0.2645,312.092008,74.82125,ng/ml,239.741,0.0318628661,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,0.8874,402.2702,96.44066,ng/ml,239.741,0.0250357911,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,1.2241,494.825941,118.630066,ng/ml,239.741,0.05007036,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,1.7992,447.350391,107.24823,ng/ml,239.741,0.0352784358,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,2.8381,307.307136,73.67412,ng/ml,239.741,0.0409667157,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,3.9323,194.556609,46.6431961,ng/ml,239.741,0.037837062,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,5.8247,117.394583,28.1442947,ng/ml,239.741,0.0150776422,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,7.9998,86.50872,20.739687,ng/ml,239.741,0.0216212366,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,11.8335,50.851561,12.1912041,ng/ml,239.741,0.0122328922,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,23.9013,21.005637,5.03591251,ng/ml,239.741,0.0105259195,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,35.8527,22.015035,5.27790642,ng/ml,239.741,0.003982324,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,47.9761,14.715143,3.52782321,ng/ml,239.741,0.00284352968,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Bupropion (n=17),bup,71.8795,6.053838,1.45135319,ng/ml,239.741,NaN,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,0.92,203.545766,52.0547943,ng/ml,255.74,0.0945205539,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,1.4359,361.561547,92.46575,ng/ml,255.74,0.06917808,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,1.7837,361.561547,92.46575,ng/ml,255.74,0.10205479,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,3.0004,380.30922,97.26028,ng/ml,255.74,0.0904109553,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,3.9272,399.056831,102.054794,ng/ml,255.74,0.097260274,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,5.8417,361.561547,92.46575,ng/ml,255.74,0.07123287,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,7.9286,361.561547,92.46575,ng/ml,255.74,0.129452065,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,11.9311,294.605693,75.34246,ng/ml,255.74,0.07123287,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,23.9911,241.041046,61.643837,ng/ml,255.74,0.07739726,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,36.0525,147.302847,37.67123,ng/ml,255.74,0.04041096,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,47.8797,117.842292,30.1369877,ng/ml,255.74,0.0287671238,17
+Fan 2009 - 150 mg SR (n=17),Fan 2009 - Hydroxybupropion (n=17),ohb,71.9403,45.529972,11.6438351,ng/ml,255.74,0.0157534257,17
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,1.0328,188.393164,45.1655655,ng/ml,239.741,0.00423841039,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,1.957,313.251946,75.0993347,ng/ml,239.741,0.00410596048,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,2.9898,330.93107,79.3377457,ng/ml,239.741,0.00384105952,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,4.0227,287.285738,68.87417,ng/ml,239.741,0.00384105952,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,5.0011,272.368973,65.29801,ng/ml,239.741,0.00370860915,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,5.9796,209.939574,50.3311234,ng/ml,239.741,0.00304635754,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,7.0668,176.238756,42.2516556,ng/ml,239.741,0.00185430457,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,8.0453,147.510188,35.36424,ng/ml,239.741,0.00172185432,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,11.9592,70.164018,16.8211918,ng/ml,239.741,0.001192053,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,24.0272,25.413739,6.09271526,ng/ml,239.741,0.000662251667,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Bupropion (n=30),bup,48.0544,8.287089,1.986755,ng/ml,239.741,NaN,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,0.9414,263.060473,67.2750854,ng/ml,255.74,0.0062581487,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,2.01,644.396313,164.797913,ng/ml,255.74,0.0135593219,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,2.8124,919.692215,235.202087,ng/ml,255.74,0.015123859,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,4.0385,1076.712759,275.358521,ng/ml,255.74,0.0177314226,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,4.7161,1205.184316,308.213837,ng/ml,255.74,0.0166883972,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,6.088,1270.439509,324.9022,ng/ml,255.74,0.0224250332,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,6.9125,1294.910339,331.16037,ng/ml,255.74,0.022946544,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,7.8789,1272.478834,325.423737,ng/ml,255.74,0.022946544,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,11.8968,1017.575194,260.23468,ng/ml,255.74,0.015123859,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,23.7608,840.162325,214.863113,ng/ml,255.74,0.0156453717,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,48.0487,387.453468,99.08735,ng/ml,255.74,0.008865711,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,72.1787,163.138305,41.72099,ng/ml,255.74,0.004693611,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,96.2965,77.490694,19.81747,ng/ml,255.74,NaN,30
+Farid 2008 - 150 mg SR (n=30),Farid 2008 - Hydroxybupropion (n=30),ohb,119.9973,32.627661,8.344198,ng/ml,255.74,NaN,30
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,0.0698,420.229172,0.100746162,mg/l,239.741,0.0685366541,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,0.6618,632.667449,0.151676327,mg/l,239.741,0.039698638,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,1.698,588.879887,0.141178653,mg/l,239.741,0.0430694036,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,2.5702,396.687159,0.0951021761,mg/l,239.741,0.02659012,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,3.5163,229.486917,0.0550174229,mg/l,239.741,0.0138546824,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,4.5485,162.266017,0.0389018171,mg/l,239.741,0.0104831969,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,5.7981,146.589444,0.0351435,mg/l,239.741,0.008989423,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,7.5291,98.085021,0.0235150009,mg/l,239.741,0.00561576569,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,9.6119,72.998875,0.0175008234,mg/l,239.741,NaN,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,11.5574,58.854334,0.0141097968,mg/l,239.741,NaN,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,23.449,34.904764,0.008368103,mg/l,239.741,NaN,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,35.7599,21.872643,0.00524376938,mg/l,239.741,NaN,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,47.8631,15.098479,0.00361972442,mg/l,239.741,NaN,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,59.9666,9.886538,0.0023702085,mg/l,239.741,NaN,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Bupropion (n=19),bup,71.8619,7.808101,0.00187192194,mg/l,239.741,NaN,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,0.3465,382.201298,0.09774416,mg/l,255.74,0.02470396,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,0.8316,891.788926,0.2280661,mg/l,255.74,0.0135242408,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,1.871,1427.669899,0.3651123,mg/l,255.74,0.120254993,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,3.6728,1449.417549,0.370674044,mg/l,255.74,0.151691884,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,4.9201,1374.575741,0.351534,mg/l,255.74,0.137082979,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,5.8903,1370.063737,0.3503801,mg/l,255.74,0.140458077,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,7.8306,1233.628294,0.3154881,mg/l,255.74,0.110112362,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,10.0481,1163.061445,0.297441334,mg/l,255.74,0.21543619,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,11.7806,1035.438422,0.264803022,mg/l,255.74,0.07635043,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,23.769,867.022089,0.221732229,mg/l,255.74,0.0591807179,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,35.9654,553.594569,0.141576275,mg/l,255.74,0.00299661513,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,47.9538,398.358747,0.101876266,mg/l,255.74,0.002998778,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,59.873,243.131361,0.0621784143,mg/l,255.74,0.0007559127,19
+Gao 2012 - 150 mg SR (n=19),Gao 2012 - Hydroxybupropion (n=19),ohb,71.7921,166.987106,0.0427052826,mg/l,255.74,0.0168647468,19
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,0.4942,46.129974,0.011059246,mg/l,239.741,0.00603231648,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,0.9987,311.37732,0.07464991,mg/l,239.741,0.0208617579,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,1.5217,390.007967,0.0935009,mg/l,239.741,0.0198563728,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,2.0086,280.973449,0.0673608556,mg/l,239.741,0.0115619386,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,2.4989,242.182355,0.05806104,mg/l,239.741,0.008797128,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,3.0175,226.456227,0.0542908423,mg/l,239.741,0.006535009,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,3.9997,187.665121,0.0449910238,mg/l,239.741,0.008043088,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,5.0359,133.147868,0.031921003,mg/l,239.741,0.00502693,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,6.0186,103.792434,0.0248833019,mg/l,239.741,0.004021544,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,7.9854,75.485411,0.018096948,mg/l,239.741,0.00326750451,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,10.0071,53.468834,0.0128186718,mg/l,239.741,0.00276481151,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,11.9746,39.839523,0.009551167,mg/l,239.741,0.00226211851,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Bupropion  (n=7),bup,24.0006,11.532493,0.00276481151,mg/l,239.741,NaN,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,0.5134,19.129139,0.004892086,mg/l,255.74,0.00201438833,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,1.0069,229.549682,0.0587050356,mg/l,255.74,0.0178417265,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,1.4988,402.837194,0.103021584,mg/l,255.74,0.0201438852,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,2.0129,437.719747,0.111942448,mg/l,255.74,0.0201438852,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,2.5264,461.349863,0.117985614,mg/l,255.74,0.0210071951,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,3.0118,492.856636,0.126043156,mg/l,255.74,0.0201438852,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,4.008,488.355697,0.124892086,mg/l,255.74,0.0201438852,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,5.0321,469.226558,0.12,mg/l,255.74,0.0172661841,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,6.0274,445.596461,0.113956839,mg/l,255.74,0.0169784166,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,8.0195,426.467311,0.10906475,mg/l,255.74,0.0181294959,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,10.0116,410.713913,0.105035976,mg/l,255.74,0.0210071951,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,12.0027,371.330375,0.09496403,mg/l,255.74,0.0169784166,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Hydroxybupropion (n=7),ohb,24.0132,289.187573,0.07395683,mg/l,255.74,0.0152517976,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,0.9812,12.43523,0.003006304,mg/l,241.757,0.0009928057,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,1.4851,22.789822,0.005509599,mg/l,241.757,0.0009928057,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,1.9624,21.598313,0.00522154337,mg/l,241.757,0.0009784172,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,2.4928,26.596367,0.006429858,mg/l,241.757,0.000561167,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,2.9967,24.452531,0.00591157051,mg/l,241.757,0.0004892086,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,3.9779,25.699938,0.00621314,mg/l,241.757,0.0005755237,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,4.9856,24.864211,0.006011097,mg/l,241.757,0.0005755555,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,5.9669,24.445163,0.00590978935,mg/l,241.757,0.0009927899,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,8.0088,20.750088,0.005016479,mg/l,241.757,0.0010215668,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,9.9978,24.435168,0.005907373,mg/l,241.757,0.0009784172,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,11.9867,21.156839,0.005114814,mg/l,241.757,0.000374100724,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Erythrohydrobupropion (n=7),ehb,24.0,13.62799,0.00329466187,mg/l,241.757,0.000877697836,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,0.5106,4.44523,0.00107466546,mg/l,241.757,0.000971223,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,0.9944,128.52777,0.0310724881,mg/l,241.757,0.0110071944,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,1.505,194.581403,0.0470414162,mg/l,241.757,0.009064748,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,1.9888,174.039275,0.042075213,mg/l,241.757,0.00701426761,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,2.5263,161.530845,0.0390512124,mg/l,241.757,0.00496390741,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,3.0101,165.539198,0.04002026,mg/l,241.757,0.00410071947,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,4.0045,161.503369,0.03904457,mg/l,241.757,0.005071942,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,5.0258,153.003282,0.0369896144,mg/l,241.757,0.00604316546,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,5.9933,144.950591,0.03504282,mg/l,241.757,0.004964029,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,8.009,132.41468,0.0320121758,mg/l,241.757,0.00496414956,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,9.9978,130.145824,0.031463664,mg/l,241.757,0.004964029,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,12.0134,107.789698,0.0260589141,mg/l,241.757,0.003021462,7
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2016 - Threohydrobupropion (n=7),thb,23.9731,70.071984,0.0169403926,mg/l,241.757,0.001942446,7
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,0.4457,5.610099,0.00134497078,mg/l,239.741,NaN,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,1.0162,51.79849,0.0124182217,mg/l,239.741,0.004669071,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,2.0863,107.435741,0.0257567521,mg/l,239.741,0.005866025,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,3.1513,171.442742,0.0411018543,mg/l,239.741,0.00711161038,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,4.0787,203.411974,0.04876619,mg/l,239.741,0.00651460374,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,5.1317,173.408168,0.0415730476,mg/l,239.741,0.007193139,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,6.1878,173.408168,0.0415730476,mg/l,239.741,0.00501953857,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,7.1078,139.640112,0.03347746,mg/l,239.741,0.004472205,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,8.026,102.647123,0.0246087238,mg/l,239.741,0.00328744343,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,8.8185,105.014142,0.0251761954,mg/l,239.741,NaN,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,8.9508,106.218044,0.02546482,mg/l,239.741,0.002751155,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,10.2715,109.91318,0.0263506956,mg/l,239.741,0.00318158837,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,12.1097,65.061938,0.015598014,mg/l,239.741,0.00168517034,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,16.0614,41.238912,0.009886658,mg/l,239.741,0.00106812967,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,24.1016,21.290138,0.005104119,mg/l,239.741,0.0006162724,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,48.1105,8.553401,0.002050601,mg/l,239.741,0.000354803371,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Bupropion (n=12),bup,71.9916,4.267354,0.00102305971,mg/l,239.741,0.00021876242,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,0.497,5.164573,0.001320788,mg/l,255.74,0.000630603463,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,1.1989,40.335849,0.01031549,mg/l,255.74,0.00372608472,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,2.0997,141.047613,0.0360715166,mg/l,255.74,0.006684999,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,3.2043,274.168868,0.0701159462,mg/l,255.74,0.0503124781,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,4.0857,422.655846,0.108090006,mg/l,255.74,0.04853455,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,5.179,508.844358,0.130131856,mg/l,255.74,0.04172908,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,6.0538,593.947368,0.1518961,mg/l,255.74,0.0366939679,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,6.926,622.201384,0.159121782,mg/l,255.74,NaN,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,9.1043,632.068581,0.161645219,mg/l,255.74,NaN,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,10.1961,715.346633,0.182942748,mg/l,255.74,0.03056082,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,12.1526,613.072542,0.156787172,mg/l,255.74,0.02620176,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,16.0694,533.738105,0.136498183,mg/l,255.74,0.0203593522,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,24.3442,510.101697,0.130453408,mg/l,255.74,0.0149074988,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,48.0647,236.272408,0.0604243055,mg/l,255.74,0.0123115955,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,72.2211,111.148845,0.0284252055,mg/l,255.74,0.00741638243,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,96.3819,62.941062,0.0160965472,mg/l,255.74,0.00358036533,12
+Hogeland 2007 - 100 mg SR (n=12),Hogeland 2007 - Hydroxybupropion (n=12),ohb,120.1049,32.484058,0.008307473,mg/l,255.74,0.00300864666,12
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,0.4892,38.240489,0.009167813,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,0.9172,266.936736,0.06399568,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,2.0607,452.79268,0.10855297,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,3.2205,587.40115,0.140824139,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,3.9554,484.134775,0.116066955,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,5.0814,411.460034,0.09864384,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,6.0182,303.602403,0.0727859437,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,7.0455,226.339299,0.05426281,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,8.1649,174.316474,0.0417908058,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,10.0871,119.991319,0.0287668388,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,12.0007,92.437198,0.0221609864,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,14.0114,74.825641,0.0179387741,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,16.1191,67.156647,0.0161002018,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,24.048,38.780127,0.00929718651,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,36.0842,19.542944,0.004685245,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,48.0163,12.544905,0.003007528,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,60.2479,9.368422,0.00224599475,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Bupropion (n=34),bup,72.0785,6.195772,0.00148538058,mg/l,239.741,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,0.4406,91.30466,0.0233502537,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,1.1272,412.855858,0.105583757,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,2.1549,879.30359,0.2248731,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,3.2833,1298.1141,0.3319797,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,4.38,1486.678025,0.380203038,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,7.168,1512.48161,0.386802047,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,8.2322,1462.859357,0.374111652,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,10.4768,1431.101251,0.365989834,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,12.401,1405.297783,0.359390855,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,14.3203,1343.766325,0.3436548,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,16.3407,1238.567573,0.316751271,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,24.2323,994.426844,0.254314721,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,36.1745,611.344232,0.156345174,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,48.1468,448.583773,0.114720814,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,60.229,305.672128,0.07817259,mg/l,255.74,,34
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 - Hydroxybupropion (n=34),ohb,72.2101,206.427935,0.05279188,mg/l,255.74,,34
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,0.5,575.510355,0.137973428,mg/l,239.741,0.112436116,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,1.0,1283.183519,0.3076317,mg/l,239.741,NaN,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,1.5,848.233719,0.2033564,mg/l,239.741,0.06132879,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,2.0,773.549902,0.185451627,mg/l,239.741,0.08841653,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,3.0,526.120689,0.1261327,mg/l,239.741,0.0546857,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,4.0,383.152027,0.09185725,mg/l,239.741,0.0383304954,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,6.0,216.590237,0.05192556,mg/l,239.741,0.0214650761,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,8.0,160.880638,0.0385696851,mg/l,239.741,0.0153321978,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,10.0,132.887658,0.03185862,mg/l,239.741,0.009709531,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,12.0,96.356833,0.0231006835,mg/l,239.741,0.008178033,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,24.0,51.395813,0.0123216836,mg/l,239.741,NaN,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,36.0,38.486746,0.009226851,mg/l,239.741,NaN,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Bupropion (n=13),bup,48.0,31.972997,0.00766523834,mg/l,239.741,NaN,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,0.5,350.470049,0.08402204,mg/l,239.741,0.0730027556,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,1.0,896.284077,0.214876041,mg/l,239.741,0.124655642,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,1.5,1180.681936,0.283057868,mg/l,239.741,0.148071617,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,2.0,1197.918087,0.28719008,mg/l,239.741,0.141184568,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,3.0,1298.462774,0.311294764,mg/l,239.741,0.128099173,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,4.0,1324.317076,0.3174931,mg/l,239.741,0.141184568,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,6.0,1275.481244,0.305785149,mg/l,239.741,0.134986222,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,8.0,1172.06374,0.280991733,mg/l,239.741,0.1301653,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,10.0,1002.574149,0.240358129,mg/l,239.741,0.09710744,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,12.0,1002.574149,0.240358129,mg/l,239.741,0.111570247,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,24.0,864.684288,0.207300276,mg/l,239.741,0.1053719,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,36.0,643.485945,0.154269964,mg/l,239.741,0.0785124,13
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b - Hydroxybupropion (n=13),ohb,48.0,488.359901,0.117079891,mg/l,239.741,0.065427,13
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,0.5372,60.053926,0.0143973883,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,0.9924,362.077492,0.08680482,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,1.9444,668.800284,0.160338849,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,2.9641,773.094615,0.185342476,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,3.9825,790.418585,0.189495742,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,5.0,739.110674,0.177195132,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,6.0153,565.359284,0.1355398,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,7.0303,418.215345,0.100263365,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,8.0453,309.368026,0.0741682,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,10.0043,197.916728,0.0474487543,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,12.0376,148.025301,0.0354877338,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,14.0721,123.781164,0.02967542,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,16.0335,100.101026,0.02399832,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,24.0284,61.872795,0.0148334457,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,36.0207,29.899797,0.00716820732,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,48.0171,21.116329,0.00506244972,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,60.0101,10.911038,0.00261582318,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Bupropion (n=24),bup,72.0088,9.632668,0.00230934541,mg/l,239.741,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,0.5143,112.133769,0.02867709,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,0.9852,420.481618,0.107533969,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,2.0393,1142.74706,0.292246133,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,3.0809,1728.138019,0.441954017,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,4.0439,2076.722844,0.5311011,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,5.0793,2356.216861,0.6025789,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,6.1121,2355.828185,0.6024795,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,7.0711,2355.467662,0.6023873,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,8.1037,2328.165715,0.5954051,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,10.0945,2222.844917,0.568470359,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,12.0838,1980.862986,0.5065859,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,14.0773,2146.139654,0.548853755,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,16.0672,1956.980793,0.500478268,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,24.0302,1607.592477,0.4111257,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,36.0474,1136.560053,0.290663868,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,48.0648,812.831391,0.2078735,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,60.0808,542.573571,0.138757765,mg/l,255.74,,24
+Kustra 1999 - 300 mg SR (n=24),Kustra 1999 - Hydroxybupropion (n=24),ohb,72.0952,338.038965,0.086450085,mg/l,255.74,,24
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,0.5848,183.944632,0.04409907,mg/l,239.741,0.00789907,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,0.9942,554.18837,0.132861674,mg/l,239.741,0.0158616789,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,1.9883,748.672109,0.1794874,mg/l,239.741,0.0164874,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,2.9825,569.391135,0.1365064,mg/l,239.741,0.0115063814,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,3.9766,434.633713,0.104199521,mg/l,239.741,0.01119952,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,5.1462,343.225856,0.08228531,mg/l,239.741,0.007585301,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,6.1404,268.223958,0.06430428,mg/l,239.741,0.00510428241,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,8.0702,199.066802,0.0477244742,mg/l,239.741,0.00392447272,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,10.0,142.798061,0.03423455,mg/l,239.741,0.00333455065,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,11.9883,112.305357,0.0269241985,mg/l,239.741,0.00222419831,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,24.0936,42.999156,0.0103086606,mg/l,239.741,0.0,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,36.0819,19.390046,0.004648589,mg/l,239.741,0.0,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,47.9532,18.044504,0.00432600733,mg/l,239.741,0.0,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,60.117,12.00797,0.00287880283,mg/l,239.741,0.0,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Bupropion (n=14),bup,72.1053,11.832391,0.00283670914,mg/l,239.741,0.0,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,0.5442,103.624913,0.0265010353,mg/l,255.74,0.003928553,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,0.9675,364.651616,0.0932560042,mg/l,255.74,0.014727992,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,1.935,713.947587,0.182584956,mg/l,255.74,0.02454492,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,2.9025,838.666224,0.2144805,mg/l,255.74,0.0250358041,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,3.9305,875.086744,0.223794684,mg/l,255.74,0.02307153,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,5.1398,873.109283,0.223288968,mg/l,255.74,0.02896139,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,6.0469,817.401236,0.209042192,mg/l,255.74,0.0225806441,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,8.0423,819.224994,0.2095086,mg/l,255.74,0.0250350647,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,10.0378,725.075506,0.18543081,mg/l,255.74,0.0215988774,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,11.9728,663.559826,0.16969879,mg/l,255.74,0.0171809252,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,24.0665,513.261332,0.131261453,mg/l,255.74,0.0103085553,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,35.9788,353.374247,0.09037193,mg/l,255.74,0.0107986974,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,47.9516,279.860092,0.07157142,mg/l,255.74,0.007854138,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,60.0454,187.14551,0.0478605926,mg/l,255.74,0.00834650453,14
+Lei 2009 - 150 mg SR (n=14),Lei 2009 - Hydroxybupropion (n=14),ohb,71.9577,138.587296,0.035442315,mg/l,255.74,0.0,14
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,0.498,412.505496,0.09889448,mg/l,239.741,NaN,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,0.9577,687.509074,0.164824113,mg/l,239.741,0.0619095452,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,1.494,729.430364,0.174874365,mg/l,239.741,0.0470351763,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,1.9537,620.435049,0.148743719,mg/l,239.741,0.05105528,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,2.9497,471.195265,0.112964824,mg/l,239.741,0.05427136,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,3.9457,415.859156,0.09969849,mg/l,239.741,0.0349748768,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,5.9761,276.680479,0.0663316548,mg/l,239.741,0.0325628147,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,7.9681,234.759204,0.0562814064,mg/l,239.741,0.0233165827,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,9.9984,201.222175,0.0482412055,mg/l,239.741,0.0217085425,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,11.9904,181.099958,0.043417085,mg/l,239.741,0.0225125626,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,23.9808,102.287943,0.0245226137,mg/l,239.741,0.0196984913,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,36.0096,55.336102,0.0132663324,mg/l,239.741,0.0128643224,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Bupropion (n=16),bup,48.0383,40.244435,0.009648241,mg/l,239.741,0.00562814064,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,0.5367,495.899797,0.126821414,mg/l,255.74,NaN,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,0.9968,731.780386,0.187145516,mg/l,255.74,0.08964552,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,1.5335,937.436979,0.239740133,mg/l,255.74,0.0957401246,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,2.0319,973.780163,0.249034539,mg/l,255.74,0.145034537,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,3.0288,1046.46647,0.267623335,mg/l,255.74,0.13762334,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,4.0256,1046.592094,0.267655462,mg/l,255.74,0.137655467,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,5.9425,1004.50653,0.2568925,mg/l,255.74,0.144892484,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,7.9361,968.477121,0.247678339,mg/l,255.74,0.140678361,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,9.9681,932.452776,0.238465473,mg/l,255.74,0.123465471,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,11.9617,805.72246,0.206055462,mg/l,255.74,0.125255466,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,24.0,728.631356,0.186340183,mg/l,255.74,0.0974402055,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,35.9617,554.783037,0.141880214,mg/l,255.74,0.09128021,16
+Qin 2012 - 150 mg SR (n=16),Qin 2012 - Hydroxybupropion (n=16),ohb,48.0,399.084433,0.102061853,mg/l,255.74,0.0541618541,16
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Bupropion (n=12),bup,1.6813,70.18419,0.016826028,mg/l,239.741,NaN,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Bupropion (n=12),bup,2.5784,147.735798,0.0354183279,mg/l,239.741,NaN,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Bupropion (n=12),bup,3.6381,184.57281,0.04424967,mg/l,239.741,0.007250996,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Bupropion (n=12),bup,4.5954,171.001289,0.04099602,mg/l,239.741,0.005298805,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Bupropion (n=12),bup,5.647,180.695218,0.0433200523,mg/l,239.741,0.007715803,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Bupropion (n=12),bup,6.7641,117.490667,0.02816733,mg/l,239.741,0.00613545859,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Bupropion (n=12),bup,8.5887,81.816934,0.0196148735,mg/l,239.741,0.00446215132,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Bupropion (n=12),bup,12.4207,38.000279,0.009110225,mg/l,239.741,0.00204515271,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Bupropion (n=12),bup,24.6449,2.714306,0.0006507304,mg/l,239.741,NaN,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Bupropion (n=12),bup,48.5021,1.163274,0.000278884458,mg/l,239.741,NaN,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,1.2518,261.377297,0.06684463,mg/l,255.74,0.0106553733,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,2.2402,588.662583,0.150544569,mg/l,255.74,0.0214554425,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,3.3364,992.830797,0.253906548,mg/l,255.74,0.0440934524,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,4.4671,1111.420013,0.284234554,mg/l,255.74,0.04376545,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,5.7698,1168.494709,0.298830837,mg/l,255.74,0.0411691628,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,6.6752,1084.989708,0.277475268,mg/l,255.74,0.03752474,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,8.5339,1155.227465,0.295437872,mg/l,255.74,0.0475621372,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,12.5037,1174.8737,0.3004622,mg/l,255.74,0.0435378142,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,24.6215,897.702436,0.229578421,mg/l,255.74,0.04742158,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,48.3137,391.70558,0.100174785,mg/l,255.74,0.0188252125,12
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 - Hydroxybupropion (n=12),ohb,72.3398,169.079483,0.043240387,mg/l,255.74,0.008459612,12
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,1.3553,147.719948,0.0354145281,mg/l,239.741,0.009627381,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,2.2184,247.787362,0.05940479,mg/l,239.741,0.0120753059,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,3.1945,274.343145,0.0657713,mg/l,239.741,0.0140338168,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,4.3508,280.480435,0.06724266,mg/l,239.741,0.0148496022,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,5.2606,259.388392,0.0621860325,mg/l,239.741,0.0124018192,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,6.4098,205.626363,0.04929707,mg/l,239.741,0.0117489351,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,8.1658,139.618088,0.03347218,mg/l,239.741,0.006200626,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,12.294,77.03626,0.01846875,mg/l,239.741,0.00358951534,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,24.3906,26.103362,0.006258046,mg/l,239.741,0.0019579432,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,48.2898,10.68026,0.00256049633,mg/l,239.741,0.0013049175,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Bupropion (n=17),bup,72.4331,2.746944,0.0006585551,mg/l,239.741,NaN,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,1.2448,389.851842,0.09970071,mg/l,255.74,NaN,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,2.3263,787.305013,0.201345384,mg/l,255.74,0.09134539,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,3.4062,1149.313033,0.293925315,mg/l,255.74,0.07592533,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,4.4782,1341.690905,0.343124032,mg/l,255.74,0.0181240439,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,5.302,1470.782948,0.376138031,mg/l,255.74,0.00586199155,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,6.4419,1364.406116,0.34893322,mg/l,255.74,0.0610667765,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,8.4095,1470.670376,0.376109242,mg/l,255.74,0.037890736,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,12.3342,1460.401314,0.373483032,mg/l,255.74,0.0355169661,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,24.2532,1024.500923,0.262005866,mg/l,255.74,0.02699412,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,48.4333,474.226222,0.121278614,mg/l,255.74,0.0197213758,17
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 - Hydroxybupropion (n=17),ohb,72.3001,222.715023,0.05695714,mg/l,255.74,0.0142428577,17
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,0.8692,152.231074,0.03649603,mg/l,239.741,0.005103972,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,1.9093,256.018995,0.06137825,mg/l,239.741,0.007321746,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,2.8361,282.10396,0.0676318854,mg/l,239.741,0.00676811,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,3.9388,279.451116,0.06699589,mg/l,239.741,0.00680411467,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,4.9419,249.122738,0.0597249344,mg/l,239.741,0.006675064,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,6.0289,189.523653,0.04543659,mg/l,239.741,0.005663409,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,7.9443,132.591714,0.03178767,mg/l,239.741,0.00311232731,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,11.8798,65.5628,0.0157180913,mg/l,239.741,0.00138190819,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,23.8249,33.186505,0.007956166,mg/l,239.741,0.0008938343,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,32.0056,21.538431,0.005163645,mg/l,239.741,NaN,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,48.0044,16.866833,0.0040436713,mg/l,239.741,NaN,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,56.0032,12.668307,0.00303711253,mg/l,239.741,NaN,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,71.9105,10.124858,0.00242734351,mg/l,239.741,NaN,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Bupropion (n=16),bup,79.3581,7.518876,0.00180258276,mg/l,239.741,NaN,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,0.9344,312.581802,0.07993967,mg/l,255.74,0.0121603291,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,2.0577,735.771373,0.188166171,mg/l,255.74,0.0168338362,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,2.9933,1076.848197,0.275393158,mg/l,255.74,0.0206068531,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,4.109,1335.796121,0.3416165,mg/l,255.74,0.0273835026,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,5.1276,1487.359428,0.3803773,mg/l,255.74,0.0246227179,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,6.1389,1484.156471,0.379558176,mg/l,255.74,0.03144182,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,8.0658,1395.633995,0.356919438,mg/l,255.74,0.0230805613,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,12.102,1186.996062,0.303562373,mg/l,255.74,0.017437635,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,24.0478,1012.754559,0.259001851,mg/l,255.74,0.0179981459,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,32.218,721.814311,0.184596792,mg/l,255.74,0.0144032165,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,48.1152,490.546473,0.125452355,mg/l,255.74,0.007547638,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,56.1997,332.266912,0.08497394,mg/l,255.74,0.0105260583,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,72.1946,224.176299,0.0573308468,mg/l,255.74,0.00646915426,16
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 - Hydroxybupropion (n=16),ohb,79.4538,113.310398,0.0289780013,mg/l,255.74,NaN,16
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,180.4224,60.738061,0.0145614035,mg/l,239.741,0.0175385959,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,180.8977,209.290175,0.0501754358,mg/l,239.741,0.0228245612,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,181.8482,303.690316,0.07280702,mg/l,239.741,0.0271929819,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,182.8515,308.812784,0.0740350857,mg/l,239.741,0.0219649114,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,183.9604,290.518184,0.06964912,mg/l,239.741,0.019950876,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,184.9109,265.637542,0.06368421,mg/l,239.741,0.01701579,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,185.8614,215.144453,0.0515789464,mg/l,239.741,0.014021053,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,187.8152,141.234281,0.0338596478,mg/l,239.741,0.0138403513,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,189.9274,102.449741,0.0245614033,mg/l,239.741,0.009438597,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,191.8284,78.300875,0.01877193,mg/l,239.741,0.00652807,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,193.9406,62.933412,0.0150877191,mg/l,239.741,0.005412281,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,204.6073,30.734922,0.007368421,mg/l,239.741,0.00105157879,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,214.2706,21.221732,0.0050877193,mg/l,239.741,0.00140228076,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,228.7921,15.367462,0.00368421059,mg/l,239.741,0.0007057895,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Bupropion (n=18),bup,237.6634,12.440325,0.002982456,mg/l,239.741,0.000347543857,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,180.4224,116.710356,0.0298475064,mg/l,255.74,0.0,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,180.8977,346.124423,0.08851786,mg/l,255.74,0.02948214,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,181.8482,804.952581,0.205858573,mg/l,255.74,0.0651414245,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,182.8515,1138.995957,0.291286826,mg/l,255.74,0.09971316,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,183.9604,1340.201603,0.342743158,mg/l,255.74,0.115256846,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,184.9109,1460.910691,0.3736133,mg/l,255.74,0.119386725,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,185.8614,1485.014159,0.379777521,mg/l,255.74,0.129222482,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,187.8152,1424.537491,0.364311218,mg/l,255.74,0.131688789,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,189.9274,1396.254536,0.357078135,mg/l,255.74,0.115921855,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,191.8284,1295.528185,0.331318378,mg/l,255.74,0.127681613,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,193.9406,1190.766012,0.3045265,mg/l,255.74,0.1114735,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,204.6073,948.715633,0.242624536,mg/l,255.74,0.09337546,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,214.2706,674.513959,0.1725002,mg/l,255.74,0.07849981,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,228.7921,404.09302,0.103342749,mg/l,255.74,0.0336572528,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,237.6634,331.192578,0.08469919,mg/l,255.74,0.032300815,18
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 - Hydroxybupropion (n=18),ohb,252.8185,201.622742,0.051563,mg/l,255.74,0.0175370034,18
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,0.6572,368.98192,0.0943634361,mg/l,255.74,0.08735251,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,0.9882,693.205118,0.177280277,mg/l,255.74,0.09529364,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,1.4432,1124.348721,0.287540942,mg/l,255.74,0.08734951,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,2.0148,1248.391335,0.3192636,mg/l,255.74,0.08735251,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,2.9514,1303.325252,0.3333124,mg/l,255.74,0.0820584148,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,3.9685,1316.833573,0.336767018,mg/l,255.74,0.08294376,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,4.9854,1309.640764,0.334927529,mg/l,255.74,0.08470845,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,6.9377,1295.278689,0.331254572,mg/l,255.74,0.0829407647,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,8.9297,1225.702022,0.313461035,mg/l,255.74,0.08558781,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,10.9214,1142.324627,0.2921381,mg/l,255.74,0.07940838,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,12.9541,1069.286213,0.273459256,mg/l,255.74,0.080293715,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,24.0,851.106268,0.217661917,mg/l,255.74,0.07323493,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,36.0,643.499136,0.164568469,mg/l,255.74,NaN,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,48.0,480.732588,0.122942552,mg/l,255.74,0.0520585626,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Hydroxybupropion 1 l 1 (n=21),ohb,72.0,282.879526,0.07234361,mg/l,255.74,0.04852618,21
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,0.2857,368.993626,0.09436643,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,0.6668,555.16288,0.141977355,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,0.9604,865.573629,0.2213618,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,1.4534,982.727677,0.251322776,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,2.9741,1047.988582,0.2680126,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,3.8982,1096.010401,0.2802937,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,4.9029,1085.379291,0.2775749,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,6.8777,1022.714695,0.261549056,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,8.8147,922.098119,0.235817373,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,10.8737,852.50974,0.218020841,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,12.8121,796.722101,0.20375371,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,24.0,616.505858,0.157665208,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,36.0,464.089861,0.118686341,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,48.0,287.52264,0.07353104,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Hydroxybupropion 1 l 6 (n=20),ohb,72.0,151.772746,0.0388143621,mg/l,255.74,,20
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,0.6553,262.026394,0.06701063,mg/l,255.74,NaN,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,0.984,451.692629,0.115515873,mg/l,255.74,0.07588198,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,1.4351,662.024846,0.169306234,mg/l,255.74,0.091767244,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,1.965,723.976011,0.185149625,mg/l,255.74,0.0908819,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,3.0236,778.874736,0.199189425,mg/l,255.74,0.08293478,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,3.9194,826.919997,0.21147652,mg/l,255.74,0.07764667,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,4.8957,833.539634,0.213169426,mg/l,255.74,0.06882916,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,6.9293,812.253852,0.2077258,mg/l,255.74,0.06617315,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,8.9623,759.916321,0.194341,mg/l,255.74,0.06882318,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,10.9133,673.100497,0.172138721,mg/l,255.74,0.05382625,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,12.906,641.475819,0.164051026,mg/l,255.74,0.0582350045,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,24.0,547.490651,0.140015259,mg/l,255.74,0.05559095,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,36.0,453.739368,0.116039306,mg/l,255.74,0.05382625,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,48.0,304.785212,0.07794577,mg/l,255.74,0.0405880325,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Hydroxybupropion 6 l 6 (n=17),ohb,72.0,172.485515,0.0441114455,mg/l,255.74,0.0247117411,17
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,0.3356,99.961602,25.56418,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,0.5938,517.35129,132.307419,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,1.0357,827.76204,211.691864,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,1.4604,1220.941972,312.2437,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,1.9786,1424.362243,364.2664,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,2.9801,1520.686478,388.90036,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,3.9423,1779.157504,455.00174,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,4.9078,1758.175624,449.635834,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,6.8812,1716.188707,438.8981,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,8.8591,1791.531243,458.1662,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,10.8766,1721.954645,440.372681,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,12.8149,1624.788246,415.523346,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,24.0,1189.223743,304.13208,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,36.0,954.015125,243.979828,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,48.0,636.002307,162.65123,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Hydroxybupropion 5 l 5 (n=2),ohb,72.0,365.672089,93.51698,ng/ml,255.74,,2
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,0.3264,62.009643,15.858346,ng/ml,255.74,NaN,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,0.7018,596.681958,152.595444,ng/ml,255.74,0.0158583466,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,0.9926,945.068081,241.691711,ng/ml,255.74,0.183531478,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,1.4922,1607.361938,411.066742,ng/ml,255.74,0.1782344,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,1.9369,1445.074865,369.563446,ng/ml,255.74,0.136764035,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,3.0023,1896.744209,485.073364,ng/ml,255.74,0.267348617,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,3.9379,1896.475119,485.004547,ng/ml,255.74,0.153531641,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,4.916,1999.699808,511.403229,ng/ml,255.74,0.1252905,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,6.9505,2033.616751,520.077148,ng/ml,255.74,0.07940539,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,8.8972,1701.838387,435.228149,ng/ml,255.74,0.07764069,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,10.9299,1628.799777,416.549255,ng/ml,255.74,0.111172922,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,12.9216,1541.972316,394.344,ng/ml,255.74,0.09441129,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,24.0,1099.519199,281.19104,ng/ml,255.74,0.09352895,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,36.0,733.203726,187.509521,ng/ml,255.74,0.0388233364,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,48.0,349.614155,89.4103241,ng/ml,255.74,0.0158852655,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Hydroxybupropion 4 l X (n=3),ohb,72.0,137.96035,35.28198,ng/ml,255.74,NaN,3
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Bupropion 1l1 (n=19),bup,0.3138,313.329659,75.1179657,ng/ml,239.741,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Bupropion 1l1 (n=19),bup,1.8145,604.671133,144.964462,ng/ml,239.741,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Bupropion 1l1 (n=19),bup,3.2355,393.079635,94.2373047,ng/ml,239.741,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Bupropion 1l1 (n=19),bup,4.0675,219.42423,52.6049843,ng/ml,239.741,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Bupropion 1l1 (n=19),bup,7.9503,105.557479,25.3064556,ng/ml,239.741,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Bupropion 1l1 (n=19),bup,11.9757,57.547318,13.7964516,ng/ml,239.741,,19
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Bupropion 1l6 (n=11),bup,0.373,269.421,64.59126,ng/ml,239.741,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Bupropion 1l6 (n=11),bup,1.0452,756.371251,181.3332,ng/ml,239.741,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Bupropion 1l6 (n=11),bup,1.9613,696.472664,166.973053,ng/ml,239.741,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Bupropion 1l6 (n=11),bup,2.9774,433.002282,103.8084,ng/ml,239.741,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Bupropion 1l6 (n=11),bup,4.0043,237.387973,56.91163,ng/ml,239.741,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Bupropion 1l6 (n=11),bup,6.1715,145.522281,34.8876572,ng/ml,239.741,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Bupropion 1l6 (n=11),bup,8.0151,97.572585,23.392149,ng/ml,239.741,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Bupropion 1l6 (n=11),bup,9.8626,73.57209,17.6382465,ng/ml,239.741,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Bupropion 1l6 (n=11),bup,12.0434,67.524315,16.1883469,ng/ml,239.741,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Bupropion 1l6 (n=11),bup,23.9388,33.266421,7.975325,ng/ml,239.741,,11
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,0.5096,714.474829,171.28891,ng/ml,239.741,0.01818042,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,2.0954,1125.560501,269.843,ng/ml,239.741,0.0564577654,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,3.1182,486.884296,116.726128,ng/ml,239.741,0.0220090337,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,3.1432,644.549743,154.525,ng/ml,239.741,0.0133970706,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,4.1558,359.125973,86.09722,ng/ml,239.741,0.01626875,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,5.0023,277.275768,66.47437,ng/ml,239.741,0.011482764,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,6.1215,247.308128,59.2898979,ng/ml,239.741,0.0124405753,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,8.0946,181.392904,43.4873161,ng/ml,239.741,0.00717744138,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,9.8705,123.466218,29.5999146,ng/ml,239.741,0.005741162,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,12.1149,101.450491,24.3218422,ng/ml,239.741,0.00574160134,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,23.9433,61.207138,14.6738605,ng/ml,239.741,NaN,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,36.0392,40.914107,9.808789,ng/ml,239.741,NaN,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Bupropion 6l6 (n=6),bup,47.8056,26.617536,6.38131475,ng/ml,239.741,NaN,6
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,0.9655,849.199761,217.174347,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,3.0541,1279.565872,327.236176,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,4.0992,1255.889184,321.1811,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,5.0144,1241.069837,317.3912,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,6.1257,1223.285438,312.843018,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,8.1444,1131.70454,289.422119,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,10.0281,1010.646031,258.462616,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,12.0543,975.093454,249.3704,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,24.0096,723.458982,185.0174,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,36.2314,504.24033,128.954422,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,48.0715,370.570677,94.7697449,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,59.9744,216.253656,55.30471,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l1 (n=19),Gao 2016 - Hydroxybupropion 1l1 (n=19),ohb,71.8907,162.197623,41.48042,ng/ml,255.74,,19
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,0.4152,165.103543,42.22358,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,0.9469,710.603668,181.729782,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,1.9471,1329.787538,340.079865,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,3.045,1211.742242,309.890961,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,4.0893,1182.167827,302.3276,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,5.0696,1164.394174,297.782166,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,6.1095,1102.382416,281.923279,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,7.9976,1013.761242,259.2593,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,10.0139,904.487425,231.313614,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,11.9698,833.553922,213.17308,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,23.9402,693.9758,177.477371,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,36.0928,448.222871,114.628517,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,47.9989,317.496676,81.1966,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,59.9689,174.969725,44.7467575,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 1l6 (n=11),Gao 2016 - Hydroxybupropion 1l6 (n=11),ohb,72.0131,97.312131,24.8866043,ng/ml,255.74,,11
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,0.883,722.404497,184.747726,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,1.8433,1043.754274,266.929718,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,3.0352,1138.020943,291.037476,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,4.0135,1105.503027,282.721344,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,6.0227,943.149785,241.201126,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,7.9715,819.137014,209.4861,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,9.9278,751.152405,192.099716,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,11.9508,692.008994,176.97438,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,23.9263,590.765969,151.082489,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,35.9488,350.921483,89.74466,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,48.0573,264.411981,67.62072,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,59.8351,154.338484,39.4705238,ng/ml,255.74,,6
+Gao 2016 - 150 mg SR 6l6 (n=6),Gao 2016 - Hydroxybupropion 6l6 (n=6),ohb,71.9479,100.266351,25.6421165,ng/ml,255.74,,6
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Bupropion (n=10),bup,180.0,1.413955,0.338983059,ng/ml,239.741,NaN,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Bupropion (n=10),bup,180.5,31.768187,7.616137,ng/ml,239.741,NaN,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Bupropion (n=10),bup,181.0,107.37071,25.7411613,ng/ml,239.741,NaN,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Bupropion (n=10),bup,182.0,70.874068,16.99142,ng/ml,239.741,0.000275579136,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Bupropion (n=10),bup,183.0,40.031528,9.59719849,ng/ml,239.741,0.00341137964,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Bupropion (n=10),bup,184.0,28.63173,6.86419964,ng/ml,239.741,0.000910447154,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Bupropion (n=10),bup,186.0,17.143776,4.110066,ng/ml,239.741,0.0006356968,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Bupropion (n=10),bup,188.0,12.723004,3.05022573,ng/ml,239.741,0.000127843843,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Hydroxyburpopion (n=10),ohb,180.5,25.805095,6.599395,ng/ml,255.74,0.00728855,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Hydroxyburpopion (n=10),ohb,181.0,109.270196,27.94476,ng/ml,255.74,0.006525631,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Hydroxyburpopion (n=10),ohb,182.0,149.283898,38.1778641,ng/ml,255.74,0.008898719,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Hydroxyburpopion (n=10),ohb,183.0,149.864003,38.32622,ng/ml,255.74,0.0111016948,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Hydroxyburpopion (n=10),ohb,184.0,147.79311,37.79661,ng/ml,255.74,0.0103389826,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Hydroxyburpopion (n=10),ohb,186.0,133.710096,34.19502,ng/ml,255.74,0.009745348,10
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 Control - Hydroxyburpopion (n=10),ohb,188.0,131.222765,33.55891,ng/ml,255.74,0.007797024,10
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,0.2883,71.228958,0.0170765016,mg/l,239.741,0.0525956266,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,0.6365,393.183871,0.0942622945,mg/l,239.741,0.135587424,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,0.9697,521.396007,0.125,mg/l,239.741,0.082650274,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,1.4636,638.211512,0.153005466,mg/l,239.741,0.05327869,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,1.9809,535.641797,0.1284153,mg/l,239.741,0.04610656,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,2.9377,368.966009,0.08845628,mg/l,239.741,0.0317622945,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,3.9404,273.519232,0.0655737743,mg/l,239.741,0.0215163939,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,4.9047,203.714834,0.048838798,mg/l,239.741,0.0150273219,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,6.9202,143.882514,0.0344945379,mg/l,239.741,0.008538251,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,8.816,102.569708,0.0245901644,mg/l,239.741,0.007513661,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,10.7942,81.201022,0.0194672141,mg/l,239.741,0.00546448072,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,12.7728,65.530643,0.0157103818,mg/l,239.741,NaN,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,24.0,27.067006,0.006489071,mg/l,239.741,NaN,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,36.0,18.519531,0.004439891,mg/l,239.741,NaN,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,48.0,11.396634,0.00273224036,mg/l,239.741,NaN,21
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - Bupropion 1 l 1 (n=21),bup,72.0,8.547476,0.00204918045,mg/l,239.741,NaN,21
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,0.2857,37.039063,0.008879782,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,0.6668,262.122582,0.06284153,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,0.9604,401.731327,0.09631147,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,1.4534,507.150241,0.121584706,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,2.9741,317.681164,0.0761612,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,3.8982,250.72594,0.0601092875,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,4.9029,180.921578,0.04337432,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,6.8777,116.815497,0.028005464,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,8.8147,85.474754,0.0204918031,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,10.8737,64.106068,0.0153688528,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,12.8121,51.284854,0.0122950822,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,24.0,22.793267,0.00546448072,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,36.0,17.094952,0.004098361,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,48.0,8.547476,0.00204918045,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - Bupropion 1 l 6 (n=20),bup,72.0,5.698317,0.00136612018,mg/l,239.741,,20
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,0.6277,279.217531,0.06693989,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,0.9699,524.24514,0.125683054,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,1.4612,606.870748,0.1454918,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,1.9345,458.714521,0.109972678,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,2.9749,327.653217,0.07855191,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,3.9404,273.519232,0.0655737743,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,4.9054,213.686895,0.05122951,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,6.8795,139.608766,0.0334699452,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,8.8156,96.871385,0.0232240427,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,10.7934,71.228958,0.0170765016,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,12.8125,56.983169,0.013661202,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,24.0,27.067006,0.006489071,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,36.0,19.944111,0.004781421,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,48.0,11.396634,0.00273224036,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - Bupropion 6 l 6 (n=17),bup,72.0,7.122896,0.00170765026,mg/l,239.741,,17
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,0.3356,159.552875,38.2513657,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,0.5938,884.663716,212.090164,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,1.0357,851.898445,204.234985,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,1.4604,596.898691,143.101089,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,1.9786,505.725646,121.243172,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,2.9801,394.608473,94.60383,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,3.9423,297.737058,71.37978,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,4.9078,243.603047,58.401638,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,6.8812,160.977472,38.5929,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,8.8591,136.759604,32.7868843,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,10.8766,102.569707,24.5901642,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,12.8149,88.323907,21.1748619,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,24.0,24.217846,5.80601072,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,36.0,17.094951,4.09836054,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,48.0,11.396634,2.73224044,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - Bupropion 5 l 5 (n=2),bup,72.0,8.547475,2.04918027,ng/ml,239.741,,2
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,0.6284,287.765024,68.9890747,ng/ml,239.741,NaN,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,0.986,210.837728,50.5464478,ng/ml,239.741,0.0450819731,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,1.4755,270.670098,64.89072,ng/ml,239.741,NaN,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,1.9125,173.798674,41.6666679,ng/ml,239.741,0.0341530032,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,2.9197,136.759604,32.7868843,ng/ml,239.741,0.0122950822,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,3.9278,111.117186,26.6393452,ng/ml,239.741,0.008196721,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,4.8968,102.569707,24.5901642,ng/ml,239.741,0.008879782,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,6.8746,76.92728,18.4426231,ng/ml,239.741,0.007513661,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,8.8522,48.435693,11.6120214,ng/ml,239.741,0.00375683047,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,10.7909,38.463642,9.221312,ng/ml,239.741,0.00307377055,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,12.7299,34.189901,8.196721,ng/ml,239.741,0.00307377055,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,24.0,14.245792,3.41530037,ng/ml,239.741,NaN,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,36.0,11.396634,2.73224044,ng/ml,239.741,NaN,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,48.0,7.122896,1.70765018,ng/ml,239.741,NaN,3
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - Bupropion 4 l X (n=3),bup,72.0,4.273738,1.02459013,ng/ml,239.741,NaN,3
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,1.9843,88.934152,0.0213211626,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,3.8931,690.989443,0.1656585,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,4.922,1007.533643,0.241547123,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,6.0253,819.232701,0.196403667,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,6.9676,680.591321,0.163165644,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,8.0581,579.189884,0.138855562,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,10.0814,403.287362,0.0966845155,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,12.0981,272.903616,0.0654261857,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,15.9543,171.45457,0.04110469,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,20.1116,111.380953,0.026702581,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,24.1105,84.414597,0.02023764,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,36.1016,40.758177,0.009771406,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,48.0884,26.068276,0.00624963455,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,72.0595,13.240777,0.003174357,mg/l,239.741,,10
+Paiment 2012 - 450 mg ER (n=10),Paiement 2012 - Bupropion (n=10),bup,96.0301,4.551352,0.00109114556,mg/l,239.741,,10
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,193.1064,422.403673,101.267479,ng/ml,239.741,0.02270906,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,193.617,470.031213,112.685753,ng/ml,239.741,0.0151059879,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,194.0425,486.020985,116.519157,ng/ml,239.741,0.0303030312,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,195.0638,486.476731,116.628418,ng/ml,239.741,0.0227272734,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,196.0851,407.93312,97.7982941,ng/ml,239.741,0.0265151486,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,197.0213,360.951277,86.53482,ng/ml,239.741,0.022736378,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,198.1277,298.245482,71.50167,ng/ml,239.741,0.0151515156,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,199.1489,251.301626,60.247303,ng/ml,239.741,0.0151515156,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,201.1064,188.975677,45.3052177,ng/ml,239.741,0.007575758,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,204.1702,127.143454,30.4814987,ng/ml,239.741,0.0113636367,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,216.3404,100.974897,24.2078228,ng/ml,239.741,NaN,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,222.383,103.671516,24.8543129,ng/ml,239.741,NaN,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Bupropion (n=9),bup,228.4255,74.768375,17.925045,ng/ml,239.741,NaN,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,193.1064,366.3554,93.69173,ng/ml,255.74,NaN,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,193.5319,544.270744,139.1918,ng/ml,255.74,0.0416666679,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,194.0425,707.410206,180.913086,ng/ml,255.74,0.0530302972,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,195.0638,959.63213,245.416321,ng/ml,255.74,0.07575758,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,196.0851,1108.173762,283.404358,ng/ml,255.74,0.07575758,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,197.1064,1197.469696,306.2409,ng/ml,255.74,0.08712122,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,198.1277,1227.519747,313.9259,ng/ml,255.74,0.0946969762,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,199.0638,1227.911402,314.026062,ng/ml,255.74,0.09470607,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,201.1915,1184.367232,302.890076,ng/ml,255.74,0.09847575,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,204.1702,1052.310389,269.117859,ng/ml,255.74,0.0719696954,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,216.3404,850.041577,217.389633,ng/ml,255.74,0.06818182,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,222.383,689.643626,176.369461,ng/ml,255.74,0.05681818,9
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 DGI - Hydroxybupropion (n=9),ohb,228.4255,381.131227,97.4705,ng/ml,255.74,0.0454545468,9
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,288.0088,113.760158,27.272974,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,289.0297,119.497374,28.64842,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,290.0388,196.859319,47.19525,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,291.0274,397.809011,95.37113,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,292.0294,517.30319,124.018784,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,293.0139,576.40462,138.18782,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,293.9914,510.510655,122.390335,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,294.9917,474.112446,113.664192,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,295.9945,422.265749,101.234413,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,297.9948,350.873735,84.11882,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,299.9945,283.694946,68.01331,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,301.9918,230.56023,55.27474,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,303.9877,185.85194,44.55633,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,307.9725,138.567579,33.22033,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Bupropion (n=38),bup,312.0081,117.973381,28.2830563,ng/ml,239.741,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,288.0034,311.290304,75.25661,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,288.9594,320.919082,77.5844345,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,289.975,321.760421,77.7878342,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,290.9857,350.714705,84.787735,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,291.9671,380.548609,92.00029,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,292.9757,420.923804,101.761276,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,293.963,417.373549,100.902977,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,294.9489,422.608628,102.168594,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,295.9648,421.692907,101.947212,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,297.9661,427.769326,103.416229,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,299.9457,392.555914,94.90314,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,301.9482,391.60409,94.67303,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,303.9562,359.903664,87.00923,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,307.9671,325.494401,78.69055,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Erythrohydrobupropion (n=38),ehb,311.972,325.347808,78.65511,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,288.0096,3653.220208,934.274536,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,288.9599,3829.64026,979.3922,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,289.9984,3829.16204,979.2699,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,290.9749,4281.910964,1095.05591,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,291.9809,4679.378353,1196.70422,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,292.9879,4955.25565,1267.25708,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,293.9691,4921.642645,1258.66089,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,294.9779,4998.553531,1278.33008,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,295.9882,4931.766638,1261.25,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,297.9779,5008.225502,1280.80359,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,299.9725,4543.054274,1161.8407,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,301.9631,4520.030148,1155.95251,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,303.9574,4099.073747,1048.29712,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,307.9436,3511.395687,898.004333,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Hydroxybupropion (n=38),ohb,311.9804,3686.394385,942.7585,ng/ml,255.74,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,288.0469,1373.800138,332.1258,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,289.0233,1396.720674,337.667,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,290.0294,1401.692195,338.8689,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,291.0341,1573.912499,380.504364,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,292.0378,1847.676725,446.688782,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,293.0419,2079.628718,502.7648,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,294.0185,2078.656482,502.529755,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,294.9944,2143.389437,518.1794,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,296.0011,2088.628842,504.940643,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,297.9838,2098.601588,507.351624,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,299.9386,1905.515547,460.671722,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,301.9217,1867.702619,451.530182,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,303.9059,1698.480069,410.619446,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,307.9622,1473.436393,356.213562,ng/ml,241.757,,38
+Patent 3 - 300 mg ER MD (n=38),Patent 3 - Threohydrobupropion (n=38),thb,311.9285,1385.864318,335.0424,ng/ml,241.757,,38

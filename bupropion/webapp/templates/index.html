@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bupropion reduced-order PK model</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+<style>
+  :root { --ink:#1b2a4a; --rule:#dcdfe6; --muted:#6b7280; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Helvetica,Arial;
+         color:var(--ink); background:#f7f8fa; }
+  header { padding:14px 20px; background:#fff; border-bottom:1px solid var(--rule); }
+  h1 { margin:0; font-size:17px; letter-spacing:.01em; }
+  .warn { margin-top:4px; font-size:12px; color:#8a4b2a; }
+  main { display:grid; grid-template-columns:360px 1fr; gap:0; align-items:start; }
+  aside { padding:16px 18px; border-right:1px solid var(--rule); background:#fff; min-height:100vh; }
+  section.panel { padding:16px 20px; }
+  fieldset { border:1px solid var(--rule); border-radius:5px; margin:0 0 14px; padding:10px 12px; }
+  legend { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:0 4px; }
+  label { display:block; font-size:12px; color:var(--muted); margin:6px 0 2px; }
+  input, select, button { font:inherit; padding:5px 7px; border:1px solid var(--rule);
+                          border-radius:4px; background:#fff; color:inherit; }
+  input[type=number] { width:100%; }
+  button { cursor:pointer; background:var(--ink); color:#fff; border-color:var(--ink); }
+  button.ghost { background:#fff; color:var(--ink); }
+  table { border-collapse:collapse; width:100%; font-size:12px; }
+  th, td { text-align:left; padding:3px 6px; border-bottom:1px solid var(--rule); }
+  th { font-weight:600; color:var(--muted); font-size:11px; }
+  td input { padding:3px 5px; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .row > * { flex:1 1 auto; }
+  .toggles label { display:inline-flex; align-items:center; gap:5px; margin-right:14px;
+                   font-size:13px; color:var(--ink); }
+  details { font-size:12px; color:var(--muted); margin-bottom:10px; }
+  details p { margin:6px 0; }
+  #chart { height:560px; background:#fff; border:1px solid var(--rule); border-radius:5px; }
+  #stats { margin-top:14px; }
+  .scenario { border:1px solid var(--rule); border-radius:5px; padding:8px 10px; margin-bottom:8px;
+              background:#fcfcfd; }
+  .scenario h3 { margin:0 0 6px; font-size:13px; }
+  .small { font-size:11px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bupropion &mdash; reduced-order pharmacokinetic model</h1>
+  <div class="warn">Research model. Not a dosing tool. Simulated concentrations do not support any
+    inference about therapeutic equivalence, clinical efficacy or dosing safety.</div>
+</header>
+
+<main>
+<aside>
+  <fieldset>
+    <legend>Dosing timeline</legend>
+    <table id="doses">
+      <thead><tr><th>time (h)</th><th>dose (mg)</th><th>form</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="row" style="margin-top:8px">
+      <button class="ghost" onclick="addDose()">add dose</button>
+      <button class="ghost" onclick="fillRegimen()">repeat&hellip;</button>
+    </div>
+    <label>repeat: interval (h) &times; count</label>
+    <div class="row">
+      <input type="number" id="rep_interval" value="24" step="1" min="1">
+      <input type="number" id="rep_count" value="14" step="1" min="1" max="200">
+    </div>
+    <div class="small">mg is the labelled bupropion hydrochloride dose; the engine converts to
+      free base (&times;0.868) and then to nmol.</div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Model</legend>
+    <label>branch-fraction preset</label>
+    <select id="branching">
+      {% for b in branchings %}<option value="{{ b }}">{{ b }}</option>{% endfor %}
+    </select>
+    <div class="small" id="branch_src"></div>
+    <label><input type="checkbox" id="fitted" checked> use fitted parameters</label>
+    <label>structure</label>
+    <select id="system">
+      <option value="racemic">racemic &mdash; 4 analytes</option>
+      <option value="stereo">stereoisomers &mdash; 8 analytes</option>
+    </select>
+    <div class="small">The stereo structure splits the fitted racemic parameters using the
+      Masters 2016 exposure ratios. It reproduces every racemic exposure exactly.</div>
+    <label>formation share of the isomer ratios (0&ndash;1)</label>
+    <input type="number" id="formation_share" value="0" step="0.01" min="0" max="1">
+    <label>Kp,uu (unbound brain / plasma)</label>
+    <input type="number" id="kp_uu" value="1" step="0.1" min="0">
+    <label>simulate until (h)</label>
+    <input type="number" id="until" value="360" step="12" min="12">
+  </fieldset>
+
+  <fieldset>
+    <legend>Parameters</legend>
+    <div class="small">Blank uses the current preset or fit.</div>
+    <table id="params">
+      <thead><tr><th>name</th><th>default</th><th>override</th><th>kind</th></tr></thead>
+      <tbody>
+      {% for key, value, kind, unit, source, unc in editable %}
+        <tr title="{{ unit }} &mdash; {{ source }}{% if unc %} | {{ unc }}{% endif %}">
+          <td>{{ key }}</td>
+          <td class="small">{{ '%.4g'|format(value) }}</td>
+          <td><input type="number" step="any" data-param="{{ key }}"></td>
+          <td class="small">{{ kind }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </fieldset>
+
+  <fieldset>
+    <legend>Overlay an observed study</legend>
+    <select id="study">
+      <option value="">none</option>
+      {% for sid, form, nd, tag in studies %}
+        <option value="{{ sid }}">{{ sid }} [{{ form }}{% if tag %}, {{ tag }}{% endif %}]</option>
+      {% endfor %}
+    </select>
+    <div class="small">Digitized data from the Open Systems Pharmacology Bupropion-Model
+      (Marok et al. 2021). Selecting a study also loads its dosing schedule.</div>
+  </fieldset>
+</aside>
+
+<section class="panel">
+  <div class="row" style="margin-bottom:10px">
+    <div class="toggles">
+      <span class="group" data-system="racemic">
+      {% for key, name in analytes %}
+        <label><input type="checkbox" class="analyte" value="{{ key }}" checked> {{ name }}</label>
+      {% endfor %}
+      </span>
+      <span class="group" data-system="stereo" style="display:none">
+      {% for key, name in stereo_analytes %}
+        <label><input type="checkbox" class="analyte" value="{{ key }}" checked> {{ name }}</label>
+      {% endfor %}
+      {% for target in targets %}
+        <label><input type="checkbox" class="occ" value="{{ target }}" checked> {{ target }} occupancy</label>
+      {% endfor %}
+      </span>
+    </div>
+    <div class="toggles" style="flex:0 0 auto">
+      <label><input type="checkbox" id="logy"> log axis</label>
+    </div>
+    <button onclick="run()" style="flex:0 0 auto">simulate</button>
+    <button class="ghost" onclick="keepScenario()" style="flex:0 0 auto">keep as overlay</button>
+    <button class="ghost" onclick="clearScenarios()" style="flex:0 0 auto">clear overlays</button>
+  </div>
+
+  <div id="chart"></div>
+  <div id="kept"></div>
+  <div id="stats"></div>
+
+  <details>
+    <summary>Open scientific assumptions</summary>
+    {% for key, text in assumptions.items() %}<p><b>{{ key }}</b> &mdash; {{ text }}</p>{% endfor %}
+  </details>
+</section>
+</main>
+
+<script>
+const BRANCH_SOURCES = {{ branching_sources | tojson }};
+const COLORS = {bup:"#1b2a4a", ohb:"#c0552f", thb:"#2f7d6b", ehb:"#8a6bb5",
+                bup_R:"#1b2a4a", bup_S:"#6b7a9a", ohb_RR:"#c0552f", ohb_SS:"#e0a08a",
+                thb_RR:"#2f7d6b", thb_SS:"#8fc0b4", ehb_SR:"#8a6bb5", ehb_RS:"#c2b0dd"};
+const NAMES  = {{ names | tojson }};
+const OCC_COLORS = {DAT:"#b03030", NET:"#2a5fa8"};
+const DASHES = ["solid","dash","dot","dashdot","longdash"];
+let kept = [], observed = null, current = null;
+
+function doseRows() { return [...document.querySelectorAll("#doses tbody tr")]; }
+
+function addDose(time, mg, form) {
+  const tb = document.querySelector("#doses tbody");
+  const last = doseRows().slice(-1)[0];
+  const t = time ?? (last ? Number(last.querySelector(".t").value) + 24 : 0);
+  const d = mg ?? (last ? Number(last.querySelector(".mg").value) : 300);
+  const f = form ?? (last ? last.querySelector(".f").value : "XL");
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<td><input class="t" type="number" step="any" value="${t}"></td>
+    <td><input class="mg" type="number" step="any" value="${d}"></td>
+    <td><select class="f">{% for f in formulations %}<option>{{ f }}</option>{% endfor %}</select></td>
+    <td><button class="ghost" onclick="this.closest('tr').remove()">&times;</button></td>`;
+  tb.appendChild(tr);
+  tr.querySelector(".f").value = f;
+}
+
+function fillRegimen() {
+  const rows = doseRows();
+  if (!rows.length) return addDose();
+  const first = rows[0];
+  const t0 = Number(first.querySelector(".t").value);
+  const mg = Number(first.querySelector(".mg").value);
+  const f = first.querySelector(".f").value;
+  const dt = Number(document.getElementById("rep_interval").value);
+  const n = Math.min(Number(document.getElementById("rep_count").value), 200);
+  document.querySelector("#doses tbody").innerHTML = "";
+  for (let i = 0; i < n; i++) addDose(t0 + i * dt, mg, f);
+}
+
+function collect() {
+  const params = {};
+  document.querySelectorAll("[data-param]").forEach(el => {
+    if (el.value !== "") params[el.dataset.param] = Number(el.value);
+  });
+  return {
+    name: document.getElementById("branching").value + (document.getElementById("fitted").checked ? " (fitted)" : " (preset)"),
+    branching: document.getElementById("branching").value,
+    fitted: document.getElementById("fitted").checked,
+    params,
+    until_h: Number(document.getElementById("until").value),
+    system: document.getElementById("system").value,
+    formation_share: Number(document.getElementById("formation_share").value),
+    kp_uu: Number(document.getElementById("kp_uu").value),
+    doses: doseRows().map(r => ({
+      time_h: Number(r.querySelector(".t").value),
+      mg: Number(r.querySelector(".mg").value),
+      formulation: r.querySelector(".f").value,
+    })),
+  };
+}
+
+async function run() {
+  const res = await fetch("/api/simulate", {
+    method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({scenarios: [collect()]}),
+  });
+  const data = await res.json();
+  if (data.error) { alert(data.error); return; }
+  current = data.scenarios[0];
+  draw();
+  showStats(current);
+}
+
+function activeSystem() { return document.getElementById("system").value; }
+
+function visibleAnalytes() {
+  return [...document.querySelectorAll(`.group[data-system="${activeSystem()}"] .analyte:checked`)]
+    .map(c => c.value);
+}
+
+function visibleTargets() {
+  if (activeSystem() !== "stereo") return [];
+  return [...document.querySelectorAll(".occ:checked")].map(c => c.value);
+}
+
+function occupancyTraces(sc, dash, suffix) {
+  return visibleTargets().filter(t => sc.occupancy && sc.occupancy[t]).map(t => ({
+    x: sc.times, y: sc.occupancy[t], type: "scatter", mode: "lines", yaxis: "y2",
+    name: t + " occupancy" + suffix, line: {color: OCC_COLORS[t], width: 1.4, dash: "dot"},
+  }));
+}
+
+function tracesFor(sc, dash, suffix) {
+  return visibleAnalytes().filter(a => sc.series[a]).map(a => ({
+    x: sc.times, y: sc.series[a], type: "scatter", mode: "lines",
+    name: NAMES[a] + suffix, line: {color: COLORS[a], width: 1.8, dash},
+  })).concat(occupancyTraces(sc, dash, suffix));
+}
+
+function draw() {
+  const traces = [];
+  kept.forEach((sc, i) => traces.push(...tracesFor(sc, DASHES[(i + 1) % DASHES.length], " · " + sc.name)));
+  if (current) traces.push(...tracesFor(current, "solid", ""));
+  if (observed) {
+    for (const [a, p] of Object.entries(observed.observed)) {
+      if (!visibleAnalytes().includes(a)) continue;
+      traces.push({x: p.time_h, y: p.conc, type: "scatter", mode: "markers",
+                   name: NAMES[a] + " observed",
+                   marker: {color: COLORS[a], size: 7, symbol: "circle-open", line: {width: 1.5}}});
+    }
+  }
+  Plotly.react("chart", traces, {
+    margin: {l: 62, r: 16, t: 16, b: 46},
+    xaxis: {title: "time (h)", gridcolor: "#eef0f3"},
+    yaxis: {title: "plasma concentration (nmol/L)", gridcolor: "#eef0f3",
+            type: document.getElementById("logy").checked ? "log" : "linear"},
+    yaxis2: {title: "fractional occupancy", overlaying: "y", side: "right",
+             range: [0, 1], showgrid: false, tickformat: ".0%"},
+    legend: {orientation: "h", y: -0.17, font: {size: 10}},
+    paper_bgcolor: "#fff", plot_bgcolor: "#fff", hovermode: "x unified",
+  }, {responsive: true, displaylogo: false});
+}
+
+function showStats(sc) {
+  const rows = visibleAnalytes().map(a => {
+    const s = sc.summary[a];
+    return `<tr><td>${NAMES[a]}</td><td>${s.cmax.toFixed(1)}</td><td>${s.tmax.toFixed(2)}</td>
+            <td>${s.auc.toFixed(0)}</td><td>${s.terminal_half_life_h.toFixed(1)}</td></tr>`;
+  }).join("");
+  document.getElementById("stats").innerHTML =
+    `<table><thead><tr><th>analyte</th><th>Cmax (nmol/L)</th><th>Tmax (h)</th>
+     <th>AUC (nmol·h/L)</th><th>terminal t½ (h)</th></tr></thead><tbody>${rows}</tbody></table>
+     <div class="small">relative mass-balance error ${sc.mass_balance_error.toExponential(2)}</div>
+     ${Object.values(sc.occupancy_notes || {}).map(n => `<div class="small">${n}</div>`).join("")}`;
+}
+
+function keepScenario() {
+  if (!current) return;
+  kept.push(current);
+  document.getElementById("kept").innerHTML = kept.map((s, i) =>
+    `<div class="scenario"><h3>overlay ${i + 1}: ${s.name}</h3>
+     <div class="small">${s.doses.length} dose(s), ${s.doses[0].formulation}</div></div>`).join("");
+  draw();
+}
+
+function clearScenarios() {
+  kept = [];
+  document.getElementById("kept").innerHTML = "";
+  draw();
+}
+
+document.getElementById("system").addEventListener("change", () => {
+  document.querySelectorAll(".group").forEach(g => {
+    g.style.display = g.dataset.system === activeSystem() ? "" : "none";
+  });
+  run();
+});
+
+document.querySelectorAll(".occ").forEach(c => c.addEventListener("change", draw));
+
+document.getElementById("study").addEventListener("change", async e => {
+  observed = null;
+  if (e.target.value) {
+    const r = await fetch("/api/study/" + encodeURIComponent(e.target.value));
+    if (r.ok) {
+      observed = await r.json();
+      document.querySelector("#doses tbody").innerHTML = "";
+      observed.doses.forEach(d => addDose(d.time_h, +(d.mg_base / 0.868).toFixed(2), observed.formulation));
+      const last = observed.doses.slice(-1)[0].time_h;
+      document.getElementById("until").value = Math.ceil(last + 48);
+    }
+  }
+  run();
+});
+
+document.getElementById("branching").addEventListener("change", e => {
+  document.getElementById("branch_src").textContent = BRANCH_SOURCES[e.target.value] || "";
+});
+document.querySelectorAll(".analyte").forEach(c => c.addEventListener("change", () => {
+  draw(); if (current) showStats(current);
+}));
+document.getElementById("logy").addEventListener("change", draw);
+
+addDose(0, 300, "XL");
+document.getElementById("branch_src").textContent = BRANCH_SOURCES["marok"];
+run();
+</script>
+</body>
+</html>

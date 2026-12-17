@@ -1,0 +1,47 @@
+study_id,individual,protocol,formulation,n_doses,dose_mg_base,first_dose_h,last_dose_h,schedule_h
+Findlay 1981 - 50 mg IR (n=12) female,Findlay 1981 (n=12) female,50 mg,IR Formulation (Weibull),1,43.4,0.0,0.0,0@43.4
+Findlay 1981 - 50 mg IR (n=12) male,Findlay 1981 (n=12) male,50 mg,IR Formulation (Weibull),1,43.4,0.0,0.0,0@43.4
+Findlay 1981 - 100 mg IR (n=12) male,Findlay 1981 (n=12) male,100 mg,IR Formulation (Weibull),1,86.8,0.0,0.0,0@86.8
+Findlay 1981 - 200 mg IR (n=12) female,Findlay 1981 (n=12) female,200 mg,IR Formulation (Weibull),1,173.6,0.0,0.0,0@173.6
+Findlay 1981 - 200 mg IR (n=12) male,Findlay 1981 (n=12) male,200 mg,IR Formulation (Weibull),1,173.6,0.0,0.0,0@173.6
+Connarn 2017 - 100 mg IR (n=32),Connarn 2017 (n=33),100 mg,IR Formulation (Weibull),1,86.8,0.0,0.0,0@86.8
+Connarn 2017 - 75 mg IR (n=30),Connarn 2017 (n=33),75 mg,IR Formulation (Weibull),1,65.1,0.0,0.0,0@65.1
+Patent 1a - 100 mg IR MD (n=30),Standard Individual - Male European,100 mg bid 13 days + 100 mg tid 10 days,IR Formulation (Weibull),36,86.8,0.0,300.0,0@86.8;12@86.8;24@86.8;36@86.8;48@86.8;60@86.8;72@86.8;78@86.8;84@86.8;96@86.8;102@86.8;108@86.8;120@86.8;126@86.8;132@86.8;144@86.8;150@86.8;156@86.8;168@86.8;174@86.8;180@86.8;192@86.8;198@86.8;204@86.8;216@86.8;222@86.8;228@86.8;240@86.8;246@86.8;252@86.8;264@86.8;270@86.8;276@86.8;288@86.8;294@86.8;300@86.8
+Patent 1a - 300 mg ER MD (n=30),Standard Individual - Male European,100 mg bid 3 days + 300 mg qd 10 days,ER Formulation (Weibull),16,86.8,0.0,288.0,0@86.8;12@86.8;24@86.8;36@86.8;48@86.8;60@86.8;72@260.4;96@260.4;120@260.4;144@260.4;168@260.4;192@260.4;216@260.4;240@260.4;264@260.4;288@260.4
+Patent 1b - 150 mg SR MD (n=49),Standard Individual - Male European,150 mg qd 17 days + 150 mg qd 14 days,SR Formulation (Weibull),31,130.2,12.0,404.0,12@130.2;36@130.2;60@130.2;84@130.2;92@130.2;108@130.2;116@130.2;132@130.2;140@130.2;156@130.2;164@130.2;180@130.2;188@130.2;204@130.2;212@130.2;228@130.2;236@130.2;252@130.2;260@130.2;276@130.2;284@130.2;300@130.2;308@130.2;324@130.2;332@130.2;348@130.2;356@130.2;372@130.2;380@130.2;396@130.2;404@130.2
+Connarn 2017 - 150 mg ER (n=30),Connarn 2017 (n=33),150 mg,ER Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Connarn 2017 - 300 mg ER (n=30),Connarn 2017 (n=33),300 mg,ER Formulation (Weibull),1,260.4,0.0,0.0,0@260.4
+Posner 1985 - 100 mg IR (n=8),Posner 1985 (n=8),100 mg tid 14 days,IR Formulation (Weibull),44,86.8,0.0,384.0,0@86.8;48@86.8;56@86.8;64@86.8;72@86.8;80@86.8;88@86.8;96@86.8;104@86.8;112@86.8;120@86.8;128@86.8;136@86.8;144@86.8;152@86.8;160@86.8;168@86.8;176@86.8;184@86.8;192@86.8;200@86.8;208@86.8;216@86.8;224@86.8;232@86.8;240@86.8;248@86.8;256@86.8;264@86.8;272@86.8;280@86.8;288@86.8;296@86.8;304@86.8;312@86.8;320@86.8;328@86.8;336@86.8;344@86.8;352@86.8;360@86.8;368@86.8;376@86.8;384@86.8
+Benowitz 2013 - 150 mg SR MD (n=42),Benowitz 2013 (n=42),150 mg qd 7 days,SR Formulation (Weibull),8,130.2,0.0,168.0,0@130.2;24@130.2;48@130.2;72@130.2;96@130.2;120@130.2;144@130.2;168@130.2
+Bosilkovska 2016 - 20 mg Cap (n=30),Bosilkovska 2016 (n=30),20 mg,Capsule_Cocktail,1,17.36,0.0,0.0,0@17.36
+Dennison 2018 - 150 mg SR (n=24),Standard Individual - Male European,150 mg,SR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Fan 2009 - 150 mg SR (n=17),Standard Individual - Male Asian,150 mg,SR Formulation 2 (used for east asian studies),1,130.2,0.0,0.0,0@130.2
+Farid 2008 - 150 mg SR (n=30),Farid 2008 (n=30),150 mg,SR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Gao 2012 - 150 mg SR (n=19),Standard Individual - Male Asian,150 mg,SR Formulation 2 (used for east asian studies),1,130.2,0.0,0.0,0@130.2
+Hesse 2006 - Male 75 mg IR (n=7),Hesse 2006 (n=7),75 mg,IR Formulation (Weibull),1,65.1,0.0,0.0,0@65.1
+Hogeland 2007 - 100 mg SR (n=12),Standard Individual - Male European,100 mg,SR Formulation (Weibull),1,86.8,0.0,0.0,0@86.8
+Hsyu 1997 - 150 mg SR (n=34),Hsyu 1997 (n=34),150 mg,ER Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Kustra 1999 - 300 mg SR (n=24),Standard Individual - Male European,300 mg,SR Formulation (Weibull),1,260.4,0.0,0.0,0@260.4
+Lei 2009 - 150 mg SR (n=14),Lei 2009 (n=14),150 mg,SR Formulation 2 (used for east asian studies),1,130.2,0.0,0.0,0@130.2
+Qin 2012 - 150 mg SR (n=16),Standard Individual - Male Asian,150 mg,SR Formulation 2 (used for east asian studies),1,130.2,0.0,0.0,0@130.2
+Kharasch 2008a - 150 mg IR (n=10),Kharasch 2008a (n=10),150 mg (D8 - Kharasch 2008a),IR Formulation (Weibull),1,130.2,190.0,190.0,190@130.2
+Kharasch 2008b - 150 mg IR (n=13),Kharasch 2008b (n=13),150 mg,IR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Turpeinen 2005 - 150 mg SR (n=12),Turpeinen 2005 (n=12),150 mg,SR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Turpeinen 2007 - 150 mg SR (n=17),Turpeinen 2007 (n=17),150 mg,SR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Turpeinen 2013 - 150 mg SR (n=16),Turpeinen 2013 (n=16),150 mg,SR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Loboz 2006 - 150 mg SR (n=18),Loboz 2005 (n=18),150 mg (D8 - Loboz 2005),SR Formulation (Weibull),1,130.2,180.0,180.0,180@130.2
+Chung 2011 - 150 mg SR 1l1 (n=13),Chung 2011 (n=22),150 mg (D7 - Chung 2011),SR Formulation (Weibull),1,130.2,192.0,192.0,192@130.2
+Kharasch 2019 - 150 mg IR 1l1 (n=21),Kharasch 2019 - 1l1 (n=21),150 mg,IR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Kharasch 2019 - 150 mg IR 1l4 (n=3),Kharasch 2019 - 1l4 (n=3),150 mg,IR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Kharasch 2019 - 150 mg IR 5l5 (n=2),Kharasch 2019 - 5l5 (n=2),150 mg,IR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Chung 2011 - 150 mg SR 1l6 (n=9),Chung 2011 (n=22),150 mg (D7 - Chung 2011),SR Formulation (Weibull),1,130.2,192.0,192.0,192@130.2
+Kharasch 2019 - 150 mg IR 1l6 (n=20),Kharasch 2019 - 1l6 (n=20),150 mg,IR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Kharasch 2019 - 150 mg IR 6l6 (n=17),Kharasch 2019 - 6l6 (n=17),150 mg,IR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+"Connarn, 2017 - 150 mg SR (n=32)",Connarn 2017 (n=33),150 mg,SR Formulation (Weibull),1,130.2,0.0,0.0,0@130.2
+Gao 2016 - 150 mg SR 1l1 (n=19),Standard Individual - Male Asian,150 mg,SR Formulation 2 (used for east asian studies),1,130.2,0.0,0.0,0@130.2
+Gao 2016 - 150 mg SR 1l6 (n=11),Standard Individual - Male Asian,150 mg,SR Formulation 2 (used for east asian studies),1,130.2,0.0,0.0,0@130.2
+Gao 2016 - 150 mg SR 6l6 (n=6),Standard Individual - Male Asian,150 mg,SR Formulation 2 (used for east asian studies),1,130.2,0.0,0.0,0@130.2
+Bosilkovska 2014 - 25 mg Cap (n=10),Bosilkovska 2014 (n=10),25 mg (D7 - Bosilkovska 2014),Capsule_Cocktail,1,21.7,180.0,180.0,180@21.7
+Paiment 2012 - 450 mg ER (n=10),Standard Individual - Male European,450 mg,ER Formulation (Weibull),1,390.6,0.0,0.0,0@390.6
+Patent 3 - 300 mg ER MD (n=38),Standard Individual - Male European,300 mg qd 13 days,ER Formulation (Weibull),13,260.4,0.0,288.0,0@260.4;24@260.4;48@260.4;72@260.4;96@260.4;120@260.4;144@260.4;168@260.4;192@260.4;216@260.4;240@260.4;264@260.4;288@260.4
+"Connarn, 2017 - 100 mg SR (n=30)",Connarn 2017 (n=33),100 mg,SR Formulation (Weibull),1,86.8,0.0,0.0,0@86.8

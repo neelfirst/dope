@@ -1,0 +1,13 @@
+analyte,isomer,accumulation_index,accumulation_lo,accumulation_hi,cmax_ss_nM,cmax_ss_cv_pct,auc_tau_nM_h,auc_tau_cv_pct
+bupropion,R,2.0,1.8,2.4,324.4,71,1158,58
+bupropion,S,1.7,1.4,2.0,53.2,72,191,72
+bupropion,racemic,1.9,1.7,2.2,375.4,71,1331,62
+hydroxybupropion,RR,2.9,2.7,3.1,3654.7,50,37447,49
+hydroxybupropion,SS,2.3,2.1,2.6,68.5,61,577,55
+hydroxybupropion,racemic,2.9,2.7,3.1,3718.8,50,37993,49
+threohydrobupropion,RR,6.0,5.1,7.1,490.4,57,5399,57
+threohydrobupropion,SS,1.6,1.4,1.8,231.7,75,1433,84
+threohydrobupropion,racemic,4.3,3.7,5.0,682.8,45,6539,44
+erythrohydrobupropion,SR,3.5,3.0,4.0,110.9,57,1182,60
+erythrohydrobupropion,RS,2.4,2.0,2.9,21.4,63,185,71
+erythrohydrobupropion,racemic,3.2,2.8,3.6,128.8,54,1330,57

@@ -1,0 +1,97 @@
+analyte,time_h,conc_nM,resolution,panel
+bup,6,49.525,superimposed on the dominant isomer,A
+bup_R,6,49.525,superimposed on the racemic trace,A
+bup_S,6,8.036,resolved,A
+bup,8,30.736,superimposed on the dominant isomer,A
+bup_R,8,30.736,superimposed on the racemic trace,A
+bup_S,8,5.004,resolved,A
+bup,10,22.79,superimposed on the dominant isomer,A
+bup_R,10,22.79,superimposed on the racemic trace,A
+bup_S,10,4.648,resolved,A
+bup,12,18.378,superimposed on the dominant isomer,A
+bup_R,12,18.378,superimposed on the racemic trace,A
+bup_S,12,3.69,resolved,A
+bup,16,12.008,superimposed on the dominant isomer,A
+bup_R,16,12.008,superimposed on the racemic trace,A
+bup_S,16,2.873,resolved,A
+bup,24,7.621,superimposed on the dominant isomer,A
+bup_R,24,7.621,superimposed on the racemic trace,A
+bup_S,24,2.366,resolved,A
+bup,48,3.239,superimposed on the dominant isomer,A
+bup_R,48,3.239,superimposed on the racemic trace,A
+bup_S,48,1.614,resolved,A
+bup,72,2.467,superimposed on the dominant isomer,A
+bup_R,72,2.467,superimposed on the racemic trace,A
+bup_S,72,1.149,resolved,A
+ohb,6,1071.012,superimposed on the dominant isomer,B
+ohb_RR,6,1071.012,superimposed on the racemic trace,B
+ohb_SS,6,25.583,resolved,B
+ohb,8,962.677,superimposed on the dominant isomer,B
+ohb_RR,8,962.677,superimposed on the racemic trace,B
+ohb_SS,8,20.151,resolved,B
+ohb,10,933.137,superimposed on the dominant isomer,B
+ohb_RR,10,933.137,superimposed on the racemic trace,B
+ohb_SS,10,18.801,resolved,B
+ohb,12,798.098,superimposed on the dominant isomer,B
+ohb_RR,12,798.098,superimposed on the racemic trace,B
+ohb_SS,12,15.307,resolved,B
+ohb,16,699.162,superimposed on the dominant isomer,B
+ohb_RR,16,699.162,superimposed on the racemic trace,B
+ohb_SS,16,12.589,resolved,B
+ohb,24,609.499,superimposed on the dominant isomer,B
+ohb_RR,24,609.499,superimposed on the racemic trace,B
+ohb_SS,24,8.467,resolved,B
+ohb,48,246.323,superimposed on the dominant isomer,B
+ohb_RR,48,246.323,superimposed on the racemic trace,B
+ohb_SS,48,2.621,resolved,B
+ohb,72,95.919,superimposed on the dominant isomer,B
+ohb_RR,72,95.919,superimposed on the racemic trace,B
+ohb_SS,72,1.894,resolved,B
+ehb,6,29.205,superimposed on the dominant isomer,C
+ehb_SR,6,29.205,superimposed on the racemic trace,C
+ehb_RS,6,7.119,resolved,C
+ehb,8,27.451,superimposed on the dominant isomer,C
+ehb_SR,8,27.451,superimposed on the racemic trace,C
+ehb_RS,8,6.096,resolved,C
+ehb,10,26.655,superimposed on the dominant isomer,C
+ehb_SR,10,26.655,superimposed on the racemic trace,C
+ehb_RS,10,5.549,resolved,C
+ehb,12,24.788,superimposed on the dominant isomer,C
+ehb_SR,12,24.788,superimposed on the racemic trace,C
+ehb_RS,12,4.669,resolved,C
+ehb,16,22.661,resolved,C
+ehb_SR,16,18.42,resolved,C
+ehb_RS,16,3.569,resolved,C
+ehb,24,20.564,resolved,C
+ehb_SR,24,17.294,resolved,C
+ehb_RS,24,2.777,resolved,C
+ehb,48,8.202,superimposed on the dominant isomer,C
+ehb_SR,48,8.202,superimposed on the racemic trace,C
+ehb_RS,48,1.907,resolved,C
+ehb,72,4.912,superimposed on the dominant isomer,C
+ehb_SR,72,4.912,superimposed on the racemic trace,C
+ehb_RS,72,1.033,resolved,C
+thb,6,151.447,resolved,D
+thb_RR,6,75.247,superimposed on its partner,D
+thb_SS,6,75.247,superimposed on its partner,D
+thb,8,131.154,resolved,D
+thb_RR,8,64.941,superimposed on its partner,D
+thb_SS,8,64.941,superimposed on its partner,D
+thb,10,121.853,resolved,D
+thb_RR,10,69.445,resolved,D
+thb_SS,10,52.172,resolved,D
+thb,12,107.374,resolved,D
+thb_RR,12,70.988,resolved,D
+thb_SS,12,38.292,resolved,D
+thb,16,93.886,resolved,D
+thb_RR,16,62.408,resolved,D
+thb_SS,16,24.586,resolved,D
+thb,24,77.728,resolved,D
+thb_RR,24,64.48,resolved,D
+thb_SS,24,13.245,resolved,D
+thb,48,43.73,resolved,D
+thb_RR,48,35.875,resolved,D
+thb_SS,48,3.616,resolved,D
+thb,72,30.888,superimposed on the dominant isomer,D
+thb_RR,72,30.888,superimposed on the racemic trace,D
+thb_SS,72,1.919,resolved,D

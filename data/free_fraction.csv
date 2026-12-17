@@ -1,0 +1,13 @@
+analyte,fu,kind,source,note
+bup,0.16,measured,"Wellbutrin XL label 12.3 Distribution: bupropion is 84% bound to human plasma proteins","in vitro, up to 200 mcg/mL"
+bup_R,0.16,assumed,"racemic value applied to both enantiomers","no enantiomer-resolved binding published"
+bup_S,0.16,assumed,"racemic value applied to both enantiomers",""
+ohb,0.16,measured,"Wellbutrin XL label 12.3: the extent of protein binding of hydroxybupropion is similar to that for bupropion","the label does not give a number; secondary sources quote 77% bound, fu 0.23"
+ohb_RR,0.16,measured,"as ohb; the label does not resolve stereoisomers",""
+ohb_SS,0.16,measured,"as ohb; the label does not resolve stereoisomers",""
+thb,0.58,measured,"Wellbutrin XL label 12.3: threohydrobupropion binding is about half that of bupropion, so 42% bound",""
+thb_RR,0.58,measured,"as thb",""
+thb_SS,0.58,measured,"as thb",""
+ehb,0.58,assumed,"the label is silent on erythrohydrobupropion; the threo value is used","the two are diastereomers of the same alcohol, so similar binding is plausible but untested"
+ehb_SR,0.58,assumed,"as ehb",""
+ehb_RS,0.58,assumed,"as ehb",""
